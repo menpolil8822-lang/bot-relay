@@ -1,0 +1,1518 @@
+2026-11-26 23:47:00 | INFO     | root | Logging configured
+2026-11-26 23:47:59 | INFO     | root | Logging configured
+2026-11-26 23:47:59 | INFO     | __main__ | Database initialized
+2026-11-26 23:47:59 | INFO     | __main__ | Bot starting...
+2026-11-26 23:47:59 | INFO     | aiogram.dispatcher | Start polling
+2026-11-26 23:52:44 | INFO     | root | Logging configured
+2026-11-26 23:53:10 | INFO     | root | Logging configured
+2026-11-26 23:53:18 | INFO     | root | Logging configured
+2026-11-26 23:53:18 | INFO     | __main__ | Database initialized
+2026-11-26 23:53:18 | INFO     | __main__ | Bot starting...
+2026-11-26 23:53:18 | INFO     | aiogram.dispatcher | Start polling
+2026-11-26 23:53:18 | INFO     | aiogram.dispatcher | Run polling for bot @slivpredlozka000bot id=9217436991 - 'связь с админом и предложка'
+2026-11-26 23:55:46 | INFO     | root | Logging configured
+2026-11-26 23:55:46 | INFO     | __main__ | Database initialized
+2026-11-26 23:55:46 | INFO     | __main__ | Bot starting...
+2026-11-26 23:55:46 | INFO     | aiogram.dispatcher | Start polling
+2026-11-26 23:55:46 | INFO     | aiogram.dispatcher | Run polling for bot @slivpredlozka000bot id=9217436991 - 'связь с админом и предложка'
+2026-11-27 00:00:39 | ERROR    | middlewares.error_handler | Unhandled error in handler
+Traceback (most recent call last):
+  File "D:\bot\middlewares\error_handler.py", line 18, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\bot\middlewares\rate_limit.py", line 42, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\GameX\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\aiogram\dispatcher\event\handler.py", line 76, in call
+    return await wrapped()
+                 ~~~~~~~^^
+TypeError: handle_user_message() missing 1 required positional argument: 'session'
+2026-11-27 00:00:39 | INFO     | aiogram.event | Update id=36689193 is handled. Duration 225 ms by bot id=9217436991
+2026-11-27 00:00:46 | ERROR    | middlewares.error_handler | Unhandled error in handler
+Traceback (most recent call last):
+  File "D:\bot\middlewares\error_handler.py", line 18, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\bot\middlewares\rate_limit.py", line 42, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\GameX\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\aiogram\dispatcher\event\handler.py", line 76, in call
+    return await wrapped()
+                 ~~~~~~~^^
+TypeError: handle_user_message() missing 1 required positional argument: 'session'
+2026-11-27 00:00:46 | INFO     | aiogram.event | Update id=36689194 is handled. Duration 84 ms by bot id=9217436991
+2026-11-27 00:01:14 | ERROR    | middlewares.error_handler | Unhandled error in handler
+Traceback (most recent call last):
+  File "D:\bot\middlewares\error_handler.py", line 18, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\bot\middlewares\rate_limit.py", line 42, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\GameX\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\aiogram\dispatcher\event\handler.py", line 76, in call
+    return await wrapped()
+                 ~~~~~~~^^
+TypeError: handle_user_message() missing 1 required positional argument: 'session'
+2026-11-27 00:01:14 | INFO     | aiogram.event | Update id=36689195 is handled. Duration 78 ms by bot id=9217436991
+2026-11-27 00:01:16 | ERROR    | middlewares.error_handler | Unhandled error in handler
+Traceback (most recent call last):
+  File "D:\bot\middlewares\error_handler.py", line 18, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\bot\middlewares\rate_limit.py", line 42, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\GameX\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\aiogram\dispatcher\event\handler.py", line 76, in call
+    return await wrapped()
+                 ~~~~~~~^^
+TypeError: handle_user_message() missing 1 required positional argument: 'session'
+2026-11-27 00:01:16 | INFO     | aiogram.event | Update id=36689196 is handled. Duration 77 ms by bot id=9217436991
+2026-11-27 00:01:32 | ERROR    | middlewares.error_handler | Unhandled error in handler
+Traceback (most recent call last):
+  File "D:\bot\middlewares\error_handler.py", line 18, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\bot\middlewares\rate_limit.py", line 26, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\GameX\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\aiogram\dispatcher\event\handler.py", line 76, in call
+    return await wrapped()
+                 ~~~~~~~^^
+TypeError: handle_user_message() missing 1 required positional argument: 'session'
+2026-11-27 00:01:32 | INFO     | aiogram.event | Update id=36689197 is handled. Duration 81 ms by bot id=9217436991
+2026-11-27 00:01:53 | INFO     | root | Logging configured
+2026-11-27 00:01:59 | INFO     | root | Logging configured
+2026-11-27 00:01:59 | INFO     | __main__ | Database initialized
+2026-11-27 00:01:59 | INFO     | __main__ | Bot starting...
+2026-11-27 00:01:59 | INFO     | aiogram.dispatcher | Start polling
+2026-11-27 00:01:59 | INFO     | aiogram.dispatcher | Run polling for bot @slivpredlozka000bot id=9217436991 - 'связь с админом и предложка'
+2026-11-27 00:01:59 | ERROR    | aiogram.dispatcher | Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-11-27 00:01:59 | WARNING  | aiogram.dispatcher | Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 9217436991)
+2026-11-27 00:02:03 | ERROR    | aiogram.dispatcher | Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-11-27 00:02:03 | WARNING  | aiogram.dispatcher | Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 9217436991)
+2026-11-27 00:02:04 | ERROR    | aiogram.dispatcher | Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-11-27 00:02:04 | WARNING  | aiogram.dispatcher | Sleep for 1.120531 seconds and try again... (tryings = 1, bot id = 9217436991)
+2026-11-27 00:02:09 | ERROR    | aiogram.dispatcher | Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-11-27 00:02:09 | WARNING  | aiogram.dispatcher | Sleep for 1.301514 seconds and try again... (tryings = 1, bot id = 9217436991)
+2026-11-27 00:02:10 | ERROR    | aiogram.dispatcher | Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-11-27 00:02:10 | WARNING  | aiogram.dispatcher | Sleep for 1.360644 seconds and try again... (tryings = 2, bot id = 9217436991)
+2026-11-27 00:02:14 | ERROR    | aiogram.dispatcher | Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-11-27 00:02:14 | WARNING  | aiogram.dispatcher | Sleep for 1.650972 seconds and try again... (tryings = 2, bot id = 9217436991)
+2026-11-27 00:02:16 | ERROR    | aiogram.dispatcher | Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-11-27 00:02:16 | WARNING  | aiogram.dispatcher | Sleep for 1.813893 seconds and try again... (tryings = 3, bot id = 9217436991)
+2026-11-27 00:02:21 | ERROR    | aiogram.dispatcher | Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-11-27 00:02:21 | WARNING  | aiogram.dispatcher | Sleep for 2.164584 seconds and try again... (tryings = 3, bot id = 9217436991)
+2026-11-27 00:02:23 | ERROR    | aiogram.dispatcher | Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-11-27 00:02:23 | WARNING  | aiogram.dispatcher | Sleep for 2.379823 seconds and try again... (tryings = 4, bot id = 9217436991)
+2026-11-27 00:02:29 | ERROR    | aiogram.dispatcher | Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-11-27 00:02:29 | WARNING  | aiogram.dispatcher | Sleep for 2.672344 seconds and try again... (tryings = 4, bot id = 9217436991)
+2026-11-27 00:02:31 | ERROR    | aiogram.dispatcher | Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-11-27 00:02:31 | WARNING  | aiogram.dispatcher | Sleep for 3.072360 seconds and try again... (tryings = 5, bot id = 9217436991)
+2026-11-27 00:02:34 | ERROR    | aiogram.dispatcher | Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-11-27 00:02:34 | WARNING  | aiogram.dispatcher | Sleep for 3.339014 seconds and try again... (tryings = 5, bot id = 9217436991)
+2026-11-27 00:02:38 | ERROR    | aiogram.dispatcher | Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-11-27 00:02:38 | WARNING  | aiogram.dispatcher | Sleep for 4.152551 seconds and try again... (tryings = 6, bot id = 9217436991)
+2026-11-27 00:02:42 | ERROR    | aiogram.dispatcher | Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-11-27 00:02:42 | WARNING  | aiogram.dispatcher | Sleep for 4.344326 seconds and try again... (tryings = 6, bot id = 9217436991)
+2026-11-27 00:02:46 | ERROR    | aiogram.dispatcher | Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-11-27 00:02:46 | WARNING  | aiogram.dispatcher | Sleep for 5.024011 seconds and try again... (tryings = 7, bot id = 9217436991)
+2026-11-27 00:02:52 | ERROR    | aiogram.dispatcher | Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-11-27 00:02:52 | WARNING  | aiogram.dispatcher | Sleep for 4.928018 seconds and try again... (tryings = 7, bot id = 9217436991)
+2026-11-27 00:02:57 | ERROR    | aiogram.dispatcher | Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-11-27 00:02:57 | WARNING  | aiogram.dispatcher | Sleep for 4.976715 seconds and try again... (tryings = 8, bot id = 9217436991)
+2026-11-27 00:03:02 | ERROR    | aiogram.dispatcher | Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-11-27 00:03:02 | WARNING  | aiogram.dispatcher | Sleep for 4.905615 seconds and try again... (tryings = 8, bot id = 9217436991)
+2026-11-27 00:03:07 | ERROR    | aiogram.dispatcher | Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-11-27 00:03:07 | WARNING  | aiogram.dispatcher | Sleep for 4.964850 seconds and try again... (tryings = 9, bot id = 9217436991)
+2026-11-27 00:03:12 | ERROR    | aiogram.dispatcher | Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-11-27 00:03:12 | WARNING  | aiogram.dispatcher | Sleep for 5.058287 seconds and try again... (tryings = 9, bot id = 9217436991)
+2026-11-27 00:03:17 | ERROR    | aiogram.dispatcher | Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-11-27 00:03:17 | WARNING  | aiogram.dispatcher | Sleep for 5.016403 seconds and try again... (tryings = 10, bot id = 9217436991)
+2026-11-27 00:03:22 | ERROR    | aiogram.dispatcher | Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-11-27 00:03:22 | WARNING  | aiogram.dispatcher | Sleep for 4.703286 seconds and try again... (tryings = 10, bot id = 9217436991)
+2026-11-27 00:03:27 | ERROR    | aiogram.dispatcher | Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-11-27 00:03:27 | WARNING  | aiogram.dispatcher | Sleep for 5.039776 seconds and try again... (tryings = 11, bot id = 9217436991)
+2026-11-27 00:03:32 | ERROR    | aiogram.dispatcher | Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-11-27 00:03:32 | WARNING  | aiogram.dispatcher | Sleep for 4.981704 seconds and try again... (tryings = 11, bot id = 9217436991)
+2026-11-27 00:03:37 | ERROR    | aiogram.dispatcher | Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-11-27 00:03:37 | WARNING  | aiogram.dispatcher | Sleep for 4.861034 seconds and try again... (tryings = 12, bot id = 9217436991)
+2026-11-27 00:03:42 | ERROR    | aiogram.dispatcher | Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-11-27 00:03:42 | WARNING  | aiogram.dispatcher | Sleep for 4.827314 seconds and try again... (tryings = 12, bot id = 9217436991)
+2026-11-27 00:03:46 | ERROR    | aiogram.dispatcher | Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-11-27 00:03:46 | WARNING  | aiogram.dispatcher | Sleep for 4.941418 seconds and try again... (tryings = 13, bot id = 9217436991)
+2026-11-27 00:03:51 | ERROR    | aiogram.dispatcher | Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-11-27 00:03:51 | WARNING  | aiogram.dispatcher | Sleep for 4.998468 seconds and try again... (tryings = 13, bot id = 9217436991)
+2026-11-27 00:03:57 | ERROR    | aiogram.dispatcher | Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-11-27 00:03:57 | WARNING  | aiogram.dispatcher | Sleep for 5.098259 seconds and try again... (tryings = 14, bot id = 9217436991)
+2026-11-27 00:04:02 | ERROR    | aiogram.dispatcher | Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-11-27 00:04:02 | WARNING  | aiogram.dispatcher | Sleep for 4.972282 seconds and try again... (tryings = 14, bot id = 9217436991)
+2026-11-27 00:04:11 | INFO     | root | Logging configured
+2026-11-27 00:04:11 | INFO     | __main__ | Database initialized
+2026-11-27 00:04:11 | INFO     | __main__ | Bot starting...
+2026-11-27 00:04:11 | INFO     | aiogram.dispatcher | Start polling
+2026-11-27 00:04:11 | INFO     | aiogram.dispatcher | Run polling for bot @slivpredlozka000bot id=9217436991 - 'связь с админом и предложка'
+2026-11-27 00:04:11 | ERROR    | aiogram.dispatcher | Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-11-27 00:04:11 | WARNING  | aiogram.dispatcher | Sleep for 5.072003 seconds and try again... (tryings = 15, bot id = 9217436991)
+2026-11-27 00:04:16 | ERROR    | aiogram.dispatcher | Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-11-27 00:04:16 | WARNING  | aiogram.dispatcher | Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 9217436991)
+2026-11-27 00:04:20 | ERROR    | aiogram.dispatcher | Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-11-27 00:04:20 | WARNING  | aiogram.dispatcher | Sleep for 5.150650 seconds and try again... (tryings = 16, bot id = 9217436991)
+2026-11-27 00:04:25 | ERROR    | aiogram.dispatcher | Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-11-27 00:04:25 | WARNING  | aiogram.dispatcher | Sleep for 1.263247 seconds and try again... (tryings = 1, bot id = 9217436991)
+2026-11-27 00:04:30 | ERROR    | aiogram.dispatcher | Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-11-27 00:04:30 | WARNING  | aiogram.dispatcher | Sleep for 5.028641 seconds and try again... (tryings = 17, bot id = 9217436991)
+2026-11-27 00:04:35 | ERROR    | aiogram.dispatcher | Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-11-27 00:04:35 | WARNING  | aiogram.dispatcher | Sleep for 1.771288 seconds and try again... (tryings = 2, bot id = 9217436991)
+2026-11-27 00:04:40 | ERROR    | aiogram.dispatcher | Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-11-27 00:04:40 | WARNING  | aiogram.dispatcher | Sleep for 5.032122 seconds and try again... (tryings = 18, bot id = 9217436991)
+2026-11-27 00:04:45 | ERROR    | aiogram.dispatcher | Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-11-27 00:04:45 | WARNING  | aiogram.dispatcher | Sleep for 2.352939 seconds and try again... (tryings = 3, bot id = 9217436991)
+2026-11-27 00:04:50 | ERROR    | aiogram.dispatcher | Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-11-27 00:04:50 | WARNING  | aiogram.dispatcher | Sleep for 4.964331 seconds and try again... (tryings = 19, bot id = 9217436991)
+2026-11-27 00:04:55 | ERROR    | aiogram.dispatcher | Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-11-27 00:04:55 | WARNING  | aiogram.dispatcher | Sleep for 2.968313 seconds and try again... (tryings = 4, bot id = 9217436991)
+2026-11-27 00:04:58 | ERROR    | aiogram.dispatcher | Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-11-27 00:04:58 | WARNING  | aiogram.dispatcher | Sleep for 5.040848 seconds and try again... (tryings = 20, bot id = 9217436991)
+2026-11-27 00:05:03 | ERROR    | aiogram.dispatcher | Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-11-27 00:05:03 | WARNING  | aiogram.dispatcher | Sleep for 3.804541 seconds and try again... (tryings = 5, bot id = 9217436991)
+2026-11-27 00:05:07 | ERROR    | aiogram.dispatcher | Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-11-27 00:05:07 | WARNING  | aiogram.dispatcher | Sleep for 5.032359 seconds and try again... (tryings = 21, bot id = 9217436991)
+2026-11-27 00:05:12 | ERROR    | aiogram.dispatcher | Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-11-27 00:05:12 | WARNING  | aiogram.dispatcher | Sleep for 5.037867 seconds and try again... (tryings = 6, bot id = 9217436991)
+2026-11-27 00:05:18 | ERROR    | aiogram.dispatcher | Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-11-27 00:05:18 | WARNING  | aiogram.dispatcher | Sleep for 4.986538 seconds and try again... (tryings = 22, bot id = 9217436991)
+2026-11-27 00:05:23 | ERROR    | aiogram.dispatcher | Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-11-27 00:05:23 | WARNING  | aiogram.dispatcher | Sleep for 4.955378 seconds and try again... (tryings = 7, bot id = 9217436991)
+2026-11-27 00:05:28 | ERROR    | aiogram.dispatcher | Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-11-27 00:05:28 | WARNING  | aiogram.dispatcher | Sleep for 4.963869 seconds and try again... (tryings = 23, bot id = 9217436991)
+2026-11-27 00:05:33 | ERROR    | aiogram.dispatcher | Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-11-27 00:05:33 | WARNING  | aiogram.dispatcher | Sleep for 4.786611 seconds and try again... (tryings = 8, bot id = 9217436991)
+2026-11-27 00:05:37 | ERROR    | aiogram.dispatcher | Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-11-27 00:05:37 | WARNING  | aiogram.dispatcher | Sleep for 5.072604 seconds and try again... (tryings = 24, bot id = 9217436991)
+2026-11-27 00:05:43 | ERROR    | aiogram.dispatcher | Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-11-27 00:05:43 | WARNING  | aiogram.dispatcher | Sleep for 5.037141 seconds and try again... (tryings = 9, bot id = 9217436991)
+2026-11-27 00:05:48 | ERROR    | aiogram.dispatcher | Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-11-27 00:05:48 | WARNING  | aiogram.dispatcher | Sleep for 5.034562 seconds and try again... (tryings = 25, bot id = 9217436991)
+2026-11-27 00:05:53 | ERROR    | aiogram.dispatcher | Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-11-27 00:05:53 | WARNING  | aiogram.dispatcher | Sleep for 5.049878 seconds and try again... (tryings = 10, bot id = 9217436991)
+2026-11-27 00:05:58 | ERROR    | aiogram.dispatcher | Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-11-27 00:05:58 | WARNING  | aiogram.dispatcher | Sleep for 5.073793 seconds and try again... (tryings = 26, bot id = 9217436991)
+2026-11-27 00:06:03 | ERROR    | aiogram.dispatcher | Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-11-27 00:06:03 | WARNING  | aiogram.dispatcher | Sleep for 5.017789 seconds and try again... (tryings = 11, bot id = 9217436991)
+2026-11-27 00:06:08 | ERROR    | aiogram.dispatcher | Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-11-27 00:06:08 | WARNING  | aiogram.dispatcher | Sleep for 4.901324 seconds and try again... (tryings = 27, bot id = 9217436991)
+2026-11-27 00:06:20 | INFO     | root | Logging configured
+2026-11-27 00:06:20 | INFO     | __main__ | Database initialized
+2026-11-27 00:06:20 | INFO     | __main__ | Bot starting...
+2026-11-27 00:06:20 | INFO     | aiogram.dispatcher | Start polling
+2026-11-27 00:06:21 | INFO     | aiogram.dispatcher | Run polling for bot @slivpredlozka000bot id=9217436991 - 'связь с админом и предложка'
+2026-11-27 00:09:13 | INFO     | handlers.user | Message from user 1261322625 forwarded to admin 7696954002
+2026-11-27 00:09:13 | INFO     | aiogram.event | Update id=36689198 is handled. Duration 268 ms by bot id=9217436991
+2026-11-27 00:09:16 | INFO     | handlers.user | Message from user 1261322625 forwarded to admin 7696954002
+2026-11-27 00:09:16 | INFO     | aiogram.event | Update id=36689199 is handled. Duration 156 ms by bot id=9217436991
+2026-11-27 00:09:42 | INFO     | handlers.user | Message from user 1261322625 forwarded to admin 7696954002
+2026-11-27 00:09:42 | INFO     | aiogram.event | Update id=36689200 is handled. Duration 142 ms by bot id=9217436991
+2026-11-27 00:10:19 | INFO     | handlers.user | Message from user 1261322625 forwarded to admin 7696954002
+2026-11-27 00:10:19 | INFO     | aiogram.event | Update id=36689201 is handled. Duration 141 ms by bot id=9217436991
+2026-11-27 00:10:20 | INFO     | handlers.user | Message from user 1261322625 forwarded to admin 7696954002
+2026-11-27 00:10:20 | INFO     | aiogram.event | Update id=36689202 is handled. Duration 149 ms by bot id=9217436991
+2026-11-27 00:10:21 | INFO     | handlers.user | Message from user 1261322625 forwarded to admin 7696954002
+2026-11-27 00:10:21 | INFO     | aiogram.event | Update id=36689203 is handled. Duration 143 ms by bot id=9217436991
+2026-11-27 00:10:27 | INFO     | aiogram.event | Update id=36689204 is handled. Duration 64 ms by bot id=9217436991
+2026-11-27 00:10:29 | INFO     | aiogram.event | Update id=36689205 is handled. Duration 73 ms by bot id=9217436991
+2026-11-27 00:10:31 | INFO     | aiogram.event | Update id=36689206 is handled. Duration 212 ms by bot id=9217436991
+2026-11-27 00:10:33 | INFO     | aiogram.event | Update id=36689207 is handled. Duration 198 ms by bot id=9217436991
+2026-11-27 00:10:34 | INFO     | aiogram.event | Update id=36689208 is handled. Duration 57 ms by bot id=9217436991
+2026-11-27 00:10:36 | INFO     | aiogram.event | Update id=36689209 is handled. Duration 52 ms by bot id=9217436991
+2026-11-27 00:10:38 | INFO     | aiogram.event | Update id=36689210 is handled. Duration 59 ms by bot id=9217436991
+2026-11-27 00:11:01 | INFO     | handlers.user | Message from user 1494779396 forwarded to admin 7696954002
+2026-11-27 00:11:01 | INFO     | aiogram.event | Update id=36689211 is handled. Duration 161 ms by bot id=9217436991
+2026-11-27 00:11:04 | INFO     | handlers.user | Message from user 1494779396 forwarded to admin 7696954002
+2026-11-27 00:11:04 | INFO     | aiogram.event | Update id=36689212 is handled. Duration 150 ms by bot id=9217436991
+2026-11-27 00:11:09 | INFO     | handlers.user | Message from user 1494779396 forwarded to admin 7696954002
+2026-11-27 00:11:09 | INFO     | aiogram.event | Update id=36689213 is handled. Duration 161 ms by bot id=9217436991
+2026-11-27 00:11:13 | INFO     | handlers.user | Message from user 1494779396 forwarded to admin 7696954002
+2026-11-27 00:11:13 | INFO     | aiogram.event | Update id=36689214 is handled. Duration 166 ms by bot id=9217436991
+2026-11-27 00:11:17 | INFO     | aiogram.event | Update id=36689215 is handled. Duration 53 ms by bot id=9217436991
+2026-11-27 00:11:26 | INFO     | handlers.user | Message from user 1494779396 forwarded to admin 7696954002
+2026-11-27 00:11:26 | INFO     | aiogram.event | Update id=36689216 is handled. Duration 154 ms by bot id=9217436991
+2026-11-27 00:11:52 | INFO     | handlers.user | Message from user 1494779396 forwarded to admin 7696954002
+2026-11-27 00:11:52 | INFO     | aiogram.event | Update id=36689217 is handled. Duration 169 ms by bot id=9217436991
+2026-11-27 00:11:57 | INFO     | handlers.user | Message from user 1494779396 forwarded to admin 7696954002
+2026-11-27 00:11:57 | INFO     | aiogram.event | Update id=36689218 is handled. Duration 167 ms by bot id=9217436991
+2026-11-27 00:12:15 | INFO     | handlers.user | Message from user 1494779396 forwarded to admin 7696954002
+2026-11-27 00:12:15 | INFO     | aiogram.event | Update id=36689219 is handled. Duration 158 ms by bot id=9217436991
+2026-11-27 00:12:18 | INFO     | handlers.user | Message from user 6234833632 forwarded to admin 7696954002
+2026-11-27 00:12:18 | INFO     | aiogram.event | Update id=36689220 is handled. Duration 157 ms by bot id=9217436991
+2026-11-27 00:12:20 | INFO     | handlers.user | Message from user 6234833632 forwarded to admin 7696954002
+2026-11-27 00:12:20 | INFO     | aiogram.event | Update id=36689221 is handled. Duration 160 ms by bot id=9217436991
+2026-11-27 00:12:24 | INFO     | handlers.user | Message from user 6234833632 forwarded to admin 7696954002
+2026-11-27 00:12:24 | INFO     | aiogram.event | Update id=36689222 is handled. Duration 145 ms by bot id=9217436991
+2026-11-27 00:12:36 | INFO     | handlers.user | Message from user 6234833632 forwarded to admin 7696954002
+2026-11-27 00:12:36 | INFO     | aiogram.event | Update id=36689223 is handled. Duration 148 ms by bot id=9217436991
+2026-11-27 00:12:39 | INFO     | handlers.user | Message from user 6234833632 forwarded to admin 7696954002
+2026-11-27 00:12:39 | INFO     | aiogram.event | Update id=36689224 is handled. Duration 215 ms by bot id=9217436991
+2026-11-27 00:12:40 | INFO     | handlers.user | Message from user 6234833632 forwarded to admin 7696954002
+2026-11-27 00:12:40 | INFO     | aiogram.event | Update id=36689225 is handled. Duration 151 ms by bot id=9217436991
+2026-11-27 00:12:55 | INFO     | aiogram.event | Update id=36689226 is not handled. Duration 0 ms by bot id=9217436991
+2026-11-27 00:13:07 | INFO     | handlers.user | Message from user 6234833632 forwarded to admin 7696954002
+2026-11-27 00:13:07 | INFO     | aiogram.event | Update id=36689227 is handled. Duration 176 ms by bot id=9217436991
+2026-11-27 00:14:21 | INFO     | handlers.user | Message from user 1494779396 forwarded to admin 7696954002
+2026-11-27 00:14:21 | INFO     | aiogram.event | Update id=36689228 is handled. Duration 330 ms by bot id=9217436991
+2026-11-27 00:14:42 | INFO     | aiogram.event | Update id=36689229 is handled. Duration 202 ms by bot id=9217436991
+2026-11-27 00:14:45 | INFO     | aiogram.event | Update id=36689230 is handled. Duration 54 ms by bot id=9217436991
+2026-11-27 00:14:49 | INFO     | handlers.user | Message from user 1494779396 forwarded to admin 7696954002
+2026-11-27 00:14:49 | INFO     | aiogram.event | Update id=36689231 is handled. Duration 172 ms by bot id=9217436991
+2026-11-27 00:15:41 | INFO     | handlers.user | Message from user 1494779396 forwarded to admin 7696954002
+2026-11-27 00:15:41 | INFO     | aiogram.event | Update id=36689232 is handled. Duration 159 ms by bot id=9217436991
+2026-11-27 00:15:54 | INFO     | handlers.user | Message from user 1494779396 forwarded to admin 7696954002
+2026-11-27 00:15:54 | INFO     | aiogram.event | Update id=36689233 is handled. Duration 161 ms by bot id=9217436991
+2026-11-27 00:16:07 | INFO     | handlers.user | Message from user 1494779396 forwarded to admin 7696954002
+2026-11-27 00:16:07 | INFO     | aiogram.event | Update id=36689234 is handled. Duration 190 ms by bot id=9217436991
+2026-11-27 00:16:22 | INFO     | handlers.user | Message from user 1494779396 forwarded to admin 7696954002
+2026-11-27 00:16:22 | INFO     | aiogram.event | Update id=36689235 is handled. Duration 175 ms by bot id=9217436991
+2026-11-27 00:17:01 | INFO     | aiogram.event | Update id=36689236 is handled. Duration 91 ms by bot id=9217436991
+2026-11-27 00:17:17 | INFO     | handlers.user | Message from user 1494779396 forwarded to admin 7696954002
+2026-11-27 00:17:17 | INFO     | aiogram.event | Update id=36689237 is handled. Duration 167 ms by bot id=9217436991
+2026-11-27 00:17:32 | INFO     | handlers.user | Message from user 1494779396 forwarded to admin 7696954002
+2026-11-27 00:17:32 | INFO     | aiogram.event | Update id=36689238 is handled. Duration 401 ms by bot id=9217436991
+2026-11-27 00:18:29 | INFO     | root | Logging configured
+2026-11-27 00:18:49 | INFO     | root | Logging configured
+2026-11-27 00:18:49 | INFO     | __main__ | Database initialized
+2026-11-27 00:18:49 | INFO     | __main__ | Bot starting...
+2026-11-27 00:18:49 | INFO     | aiogram.dispatcher | Start polling
+2026-11-27 00:18:49 | INFO     | aiogram.dispatcher | Run polling for bot @slivpredlozka000bot id=9217436991 - 'связь с админом и предложка'
+2026-11-27 00:21:33 | INFO     | aiogram.event | Update id=36689239 is not handled. Duration 1 ms by bot id=9217436991
+2026-11-27 00:21:50 | INFO     | aiogram.event | Update id=36689240 is not handled. Duration 0 ms by bot id=9217436991
+2026-11-27 00:21:50 | INFO     | aiogram.event | Update id=36689241 is not handled. Duration 0 ms by bot id=9217436991
+2026-11-27 00:22:29 | INFO     | aiogram.event | Update id=36689242 is handled. Duration 279 ms by bot id=9217436991
+2026-11-27 00:22:31 | INFO     | aiogram.event | Update id=36689243 is handled. Duration 55 ms by bot id=9217436991
+2026-11-27 00:22:34 | INFO     | aiogram.event | Update id=36689244 is handled. Duration 64 ms by bot id=9217436991
+2026-11-27 00:22:37 | INFO     | aiogram.event | Update id=36689245 is handled. Duration 54 ms by bot id=9217436991
+2026-11-27 00:22:41 | INFO     | aiogram.event | Update id=36689246 is handled. Duration 169 ms by bot id=9217436991
+2026-11-27 00:22:43 | INFO     | aiogram.event | Update id=36689247 is handled. Duration 53 ms by bot id=9217436991
+2026-11-27 00:23:07 | INFO     | aiogram.event | Update id=36689248 is not handled. Duration 0 ms by bot id=9217436991
+2026-11-27 00:23:08 | INFO     | aiogram.event | Update id=36689249 is handled. Duration 98 ms by bot id=9217436991
+2026-11-27 00:23:10 | INFO     | aiogram.event | Update id=36689250 is handled. Duration 104 ms by bot id=9217436991
+2026-11-27 00:23:14 | INFO     | handlers.user | Message from user 1261322625 forwarded to admin 7696954002
+2026-11-27 00:23:14 | INFO     | aiogram.event | Update id=36689251 is handled. Duration 218 ms by bot id=9217436991
+2026-11-27 00:23:20 | INFO     | aiogram.event | Update id=36689252 is handled. Duration 56 ms by bot id=9217436991
+2026-11-27 00:23:48 | INFO     | aiogram.event | Update id=36689253 is handled. Duration 52 ms by bot id=9217436991
+2026-11-27 00:24:29 | INFO     | aiogram.event | Update id=36689254 is handled. Duration 91 ms by bot id=9217436991
+2026-11-27 00:24:33 | INFO     | aiogram.event | Update id=36689255 is not handled. Duration 0 ms by bot id=9217436991
+2026-11-27 00:24:43 | INFO     | aiogram.event | Update id=36689256 is handled. Duration 70 ms by bot id=9217436991
+2026-11-27 00:24:52 | INFO     | root | Logging configured
+2026-11-27 00:25:04 | INFO     | aiogram.event | Update id=36689257 is handled. Duration 72 ms by bot id=9217436991
+2026-11-27 00:25:26 | INFO     | handlers.user | Message from user 1261322625 forwarded to admin 7696954002
+2026-11-27 00:25:26 | INFO     | aiogram.event | Update id=36689258 is handled. Duration 227 ms by bot id=9217436991
+2026-11-27 00:25:30 | INFO     | aiogram.event | Update id=36689259 is not handled. Duration 0 ms by bot id=9217436991
+2026-11-27 00:25:33 | INFO     | aiogram.event | Update id=36689260 is handled. Duration 74 ms by bot id=9217436991
+2026-11-27 00:25:35 | INFO     | aiogram.event | Update id=36689261 is handled. Duration 158 ms by bot id=9217436991
+2026-11-27 00:25:41 | INFO     | aiogram.event | Update id=36689262 is handled. Duration 73 ms by bot id=9217436991
+2026-11-27 00:25:43 | INFO     | handlers.user | Message from user 1261322625 forwarded to admin 7696954002
+2026-11-27 00:25:44 | INFO     | aiogram.event | Update id=36689263 is handled. Duration 222 ms by bot id=9217436991
+2026-11-27 00:30:41 | INFO     | root | Logging configured
+2026-11-27 00:30:41 | INFO     | __main__ | Database initialized
+2026-11-27 00:30:41 | INFO     | __main__ | Bot starting...
+2026-11-27 00:30:41 | INFO     | aiogram.dispatcher | Start polling
+2026-11-27 00:30:41 | INFO     | aiogram.dispatcher | Run polling for bot @slivpredlozka000bot id=9217436991 - 'связь с админом и предложка'
+2026-11-27 00:31:49 | INFO     | aiogram.event | Update id=36689264 is handled. Duration 163 ms by bot id=9217436991
+2026-11-27 00:32:00 | INFO     | handlers.user | Message from user 1261322625 forwarded to admin 7696954002
+2026-11-27 00:32:00 | INFO     | aiogram.event | Update id=36689265 is handled. Duration 258 ms by bot id=9217436991
+2026-11-27 00:32:06 | INFO     | aiogram.event | Update id=36689266 is handled. Duration 63 ms by bot id=9217436991
+2026-11-27 00:32:44 | INFO     | aiogram.event | Update id=36689267 is handled. Duration 57 ms by bot id=9217436991
+2026-11-27 00:33:11 | INFO     | aiogram.event | Update id=36689268 is handled. Duration 52 ms by bot id=9217436991
+2026-11-27 00:34:52 | INFO     | root | Logging configured
+2026-11-27 00:34:52 | INFO     | __main__ | Database initialized
+2026-11-27 00:34:52 | INFO     | __main__ | Bot starting...
+2026-11-27 00:34:52 | INFO     | aiogram.dispatcher | Start polling
+2026-11-27 00:34:52 | INFO     | aiogram.dispatcher | Run polling for bot @slivpredlozka000bot id=9217436991 - 'связь с админом и предложка'
+2026-11-27 00:34:52 | ERROR    | aiogram.dispatcher | Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-11-27 00:34:52 | WARNING  | aiogram.dispatcher | Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 9217436991)
+2026-11-27 00:34:56 | ERROR    | aiogram.dispatcher | Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-11-27 00:34:56 | WARNING  | aiogram.dispatcher | Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 9217436991)
+2026-11-27 00:34:58 | ERROR    | aiogram.dispatcher | Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-11-27 00:34:58 | WARNING  | aiogram.dispatcher | Sleep for 1.185616 seconds and try again... (tryings = 1, bot id = 9217436991)
+2026-11-27 00:35:02 | ERROR    | aiogram.dispatcher | Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-11-27 00:35:02 | WARNING  | aiogram.dispatcher | Sleep for 1.217616 seconds and try again... (tryings = 1, bot id = 9217436991)
+2026-11-27 00:35:04 | ERROR    | aiogram.dispatcher | Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-11-27 00:35:04 | WARNING  | aiogram.dispatcher | Sleep for 1.601121 seconds and try again... (tryings = 2, bot id = 9217436991)
+2026-11-27 00:35:08 | ERROR    | aiogram.dispatcher | Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-11-27 00:35:08 | WARNING  | aiogram.dispatcher | Sleep for 1.489862 seconds and try again... (tryings = 2, bot id = 9217436991)
+2026-11-27 00:35:10 | ERROR    | aiogram.dispatcher | Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-11-27 00:35:10 | WARNING  | aiogram.dispatcher | Sleep for 2.095366 seconds and try again... (tryings = 3, bot id = 9217436991)
+2026-11-27 00:35:15 | ERROR    | aiogram.dispatcher | Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-11-27 00:35:15 | WARNING  | aiogram.dispatcher | Sleep for 1.968738 seconds and try again... (tryings = 3, bot id = 9217436991)
+2026-11-27 00:35:17 | INFO     | root | Logging configured
+2026-11-27 00:35:17 | INFO     | __main__ | Database initialized
+2026-11-27 00:35:17 | INFO     | __main__ | Bot starting...
+2026-11-27 00:35:17 | INFO     | aiogram.dispatcher | Start polling
+2026-11-27 00:35:17 | INFO     | aiogram.dispatcher | Run polling for bot @slivpredlozka000bot id=9217436991 - 'связь с админом и предложка'
+2026-11-27 00:35:17 | ERROR    | aiogram.dispatcher | Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-11-27 00:35:17 | WARNING  | aiogram.dispatcher | Sleep for 2.821274 seconds and try again... (tryings = 4, bot id = 9217436991)
+2026-11-27 00:35:20 | ERROR    | aiogram.dispatcher | Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-11-27 00:35:20 | WARNING  | aiogram.dispatcher | Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 9217436991)
+2026-11-27 00:35:21 | ERROR    | aiogram.dispatcher | Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-11-27 00:35:21 | WARNING  | aiogram.dispatcher | Sleep for 3.511966 seconds and try again... (tryings = 5, bot id = 9217436991)
+2026-11-27 00:35:23 | ERROR    | aiogram.dispatcher | Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-11-27 00:35:23 | WARNING  | aiogram.dispatcher | Sleep for 2.706200 seconds and try again... (tryings = 4, bot id = 9217436991)
+2026-11-27 00:35:25 | ERROR    | aiogram.dispatcher | Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-11-27 00:35:25 | WARNING  | aiogram.dispatcher | Sleep for 1.174945 seconds and try again... (tryings = 1, bot id = 9217436991)
+2026-11-27 00:35:29 | ERROR    | aiogram.dispatcher | Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-11-27 00:35:29 | WARNING  | aiogram.dispatcher | Sleep for 4.585138 seconds and try again... (tryings = 6, bot id = 9217436991)
+2026-11-27 00:35:29 | ERROR    | aiogram.dispatcher | Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-11-27 00:35:29 | WARNING  | aiogram.dispatcher | Sleep for 3.584352 seconds and try again... (tryings = 5, bot id = 9217436991)
+2026-11-27 00:35:33 | ERROR    | aiogram.dispatcher | Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-11-27 00:35:33 | WARNING  | aiogram.dispatcher | Sleep for 1.486437 seconds and try again... (tryings = 2, bot id = 9217436991)
+2026-11-27 00:35:47 | INFO     | root | Logging configured
+2026-11-27 00:35:47 | INFO     | __main__ | Database initialized
+2026-11-27 00:35:47 | INFO     | __main__ | Bot starting...
+2026-11-27 00:35:47 | INFO     | aiogram.dispatcher | Start polling
+2026-11-27 00:35:47 | INFO     | aiogram.dispatcher | Run polling for bot @slivpredlozka000bot id=9217436991 - 'связь с админом и предложка'
+2026-11-27 00:36:59 | INFO     | aiogram.event | Update id=36689269 is handled. Duration 171 ms by bot id=9217436991
+2026-11-27 00:37:00 | INFO     | aiogram.event | Update id=36689270 is handled. Duration 70 ms by bot id=9217436991
+2026-11-27 00:37:01 | INFO     | handlers.user | Message from user 1261322625 forwarded to admin 7696954002
+2026-11-27 00:37:01 | INFO     | aiogram.event | Update id=36689271 is handled. Duration 224 ms by bot id=9217436991
+2026-11-27 00:37:10 | INFO     | aiogram.event | Update id=36689272 is handled. Duration 124 ms by bot id=9217436991
+2026-11-27 00:37:15 | ERROR    | middlewares.error_handler | Unhandled error in handler
+Traceback (most recent call last):
+  File "D:\bot\middlewares\error_handler.py", line 18, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\bot\middlewares\rate_limit.py", line 26, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\GameX\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\aiogram\dispatcher\event\handler.py", line 76, in call
+    return await wrapped()
+                 ~~~~~~~^^
+TypeError: handle_admin_reply() missing 1 required positional argument: 'is_admin'
+2026-11-27 00:37:15 | INFO     | aiogram.event | Update id=36689273 is handled. Duration 68 ms by bot id=9217436991
+2026-11-27 00:38:59 | INFO     | root | Logging configured
+2026-11-27 00:38:59 | INFO     | __main__ | Database initialized
+2026-11-27 00:38:59 | INFO     | __main__ | Bot starting...
+2026-11-27 00:38:59 | INFO     | aiogram.dispatcher | Start polling
+2026-11-27 00:38:59 | INFO     | aiogram.dispatcher | Run polling for bot @slivpredlozka000bot id=9217436991 - 'связь с админом и предложка'
+2026-11-27 00:39:28 | INFO     | aiogram.event | Update id=36689274 is handled. Duration 173 ms by bot id=9217436991
+2026-11-27 00:39:29 | INFO     | aiogram.event | Update id=36689275 is handled. Duration 72 ms by bot id=9217436991
+2026-11-27 00:39:31 | INFO     | handlers.user | Message from user 1261322625 forwarded to admin 7696954002
+2026-11-27 00:39:31 | INFO     | aiogram.event | Update id=36689276 is handled. Duration 441 ms by bot id=9217436991
+2026-11-27 00:39:35 | INFO     | aiogram.event | Update id=36689277 is handled. Duration 145 ms by bot id=9217436991
+2026-11-27 00:39:37 | ERROR    | middlewares.error_handler | Unhandled error in handler
+Traceback (most recent call last):
+  File "D:\bot\middlewares\error_handler.py", line 18, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\bot\middlewares\rate_limit.py", line 26, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\GameX\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\aiogram\dispatcher\event\handler.py", line 76, in call
+    return await wrapped()
+                 ~~~~~~~^^
+TypeError: handle_admin_reply() missing 1 required positional argument: 'is_admin'
+2026-11-27 00:39:37 | INFO     | aiogram.event | Update id=36689278 is handled. Duration 144 ms by bot id=9217436991
+2026-11-27 00:39:49 | INFO     | aiogram.event | Update id=36689279 is handled. Duration 124 ms by bot id=9217436991
+2026-11-27 00:39:52 | INFO     | aiogram.event | Update id=36689280 is handled. Duration 123 ms by bot id=9217436991
+2026-11-27 00:39:55 | INFO     | aiogram.event | Update id=36689281 is handled. Duration 168 ms by bot id=9217436991
+2026-11-27 00:40:59 | INFO     | root | Logging configured
+2026-11-27 00:40:59 | INFO     | __main__ | Database initialized
+2026-11-27 00:40:59 | INFO     | __main__ | Bot starting...
+2026-11-27 00:40:59 | INFO     | aiogram.dispatcher | Start polling
+2026-11-27 00:40:59 | INFO     | aiogram.dispatcher | Run polling for bot @slivpredlozka000bot id=9217436991 - 'связь с админом и предложка'
+2026-11-27 00:42:23 | INFO     | aiogram.event | Update id=36689282 is handled. Duration 163 ms by bot id=9217436991
+2026-11-27 00:48:18 | INFO     | aiogram.event | Update id=36689283 is handled. Duration 68 ms by bot id=9217436991
+2026-11-27 00:48:19 | INFO     | handlers.user | Message from user 1261322625 forwarded to admin 7696954002
+2026-11-27 00:48:19 | INFO     | aiogram.event | Update id=36689284 is handled. Duration 214 ms by bot id=9217436991
+2026-11-27 00:48:24 | INFO     | aiogram.event | Update id=36689285 is handled. Duration 127 ms by bot id=9217436991
+2026-11-27 00:48:26 | INFO     | aiogram.event | Update id=36689286 is handled. Duration 130 ms by bot id=9217436991
+2026-11-27 00:48:39 | INFO     | aiogram.event | Update id=36689287 is handled. Duration 65 ms by bot id=9217436991
+2026-11-27 00:48:43 | INFO     | handlers.user | Message from user 1261322625 forwarded to admin 7696954002
+2026-11-27 00:48:43 | INFO     | aiogram.event | Update id=36689288 is handled. Duration 228 ms by bot id=9217436991
+2026-11-27 00:48:48 | INFO     | aiogram.event | Update id=36689289 is handled. Duration 150 ms by bot id=9217436991
+2026-11-27 00:48:55 | INFO     | aiogram.event | Update id=36689290 is handled. Duration 67 ms by bot id=9217436991
+2026-11-27 00:48:57 | INFO     | handlers.user | Message from user 1261322625 forwarded to admin 7696954002
+2026-11-27 00:48:57 | INFO     | aiogram.event | Update id=36689291 is handled. Duration 197 ms by bot id=9217436991
+2026-11-27 00:50:13 | INFO     | root | Logging configured
+2026-11-27 00:50:13 | INFO     | __main__ | Database initialized
+2026-11-27 00:50:13 | INFO     | __main__ | Bot starting...
+2026-11-27 00:50:13 | INFO     | aiogram.dispatcher | Start polling
+2026-11-27 00:50:13 | INFO     | aiogram.dispatcher | Run polling for bot @slivpredlozka000bot id=9217436991 - 'связь с админом и предложка'
+2026-11-27 00:51:57 | INFO     | root | Logging configured
+2026-11-27 00:51:57 | INFO     | __main__ | Database initialized
+2026-11-27 00:51:57 | INFO     | __main__ | Bot starting...
+2026-11-27 00:51:57 | INFO     | aiogram.dispatcher | Start polling
+2026-11-27 00:51:57 | INFO     | aiogram.dispatcher | Run polling for bot @slivpredlozka000bot id=9217436991 - 'связь с админом и предложка'
+2026-11-27 00:53:02 | INFO     | aiogram.event | Update id=36689292 is handled. Duration 180 ms by bot id=9217436991
+2026-11-27 00:53:03 | INFO     | handlers.user | Message from user 1261322625 forwarded to admin 7696954002
+2026-11-27 00:53:03 | INFO     | aiogram.event | Update id=36689293 is handled. Duration 225 ms by bot id=9217436991
+2026-11-27 00:53:08 | ERROR    | middlewares.error_handler | Unhandled error in handler
+Traceback (most recent call last):
+  File "C:\Users\GameX\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sqlalchemy\engine\base.py", line 1977, in _exec_single_context
+    self.dialect.do_execute(
+    ~~~~~~~~~~~~~~~~~~~~~~~^
+        cursor, str_statement, effective_parameters, context
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\GameX\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sqlalchemy\engine\default.py", line 1192, in do_execute
+    cursor.execute(statement, parameters)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\GameX\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sqlalchemy\connectors\asyncio.py", line 258, in execute
+    self._adapt_connection._handle_exception(error)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^
+  File "C:\Users\GameX\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sqlalchemy\connectors\asyncio.py", line 412, in _handle_exception
+    self._handle_exception_no_connection(self.dbapi, error)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\GameX\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sqlalchemy\dialects\sqlite\aiosqlite.py", line 237, in _handle_exception_no_connection
+    super()._handle_exception_no_connection(dbapi, error)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "C:\Users\GameX\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sqlalchemy\connectors\asyncio.py", line 409, in _handle_exception_no_connection
+    raise error.with_traceback(exc_info[2])
+  File "C:\Users\GameX\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sqlalchemy\connectors\asyncio.py", line 256, in execute
+    return await_(self._execute_async(operation, parameters))
+  File "C:\Users\GameX\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sqlalchemy\util\concurrency.py", line 171, in await_
+    return current.parent.switch(awaitable)  # type: ignore[no-any-return]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^
+  File "C:\Users\GameX\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sqlalchemy\util\concurrency.py", line 209, in greenlet_spawn
+    value = await result
+            ^^^^^^^^^^^^
+  File "C:\Users\GameX\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sqlalchemy\connectors\asyncio.py", line 279, in _execute_async
+    result = await self._cursor.execute(operation, parameters)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\GameX\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\aiosqlite\cursor.py", line 40, in execute
+    await self._execute(self._cursor.execute, sql, parameters)
+  File "C:\Users\GameX\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\aiosqlite\cursor.py", line 32, in _execute
+    return await self._conn._execute(fn, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\GameX\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\aiosqlite\core.py", line 160, in _execute
+    return await future
+           ^^^^^^^^^^^^
+  File "C:\Users\GameX\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\aiosqlite\core.py", line 63, in _connection_worker_thread
+    result = function()
+sqlite3.IntegrityError: UNIQUE constraint failed: blocked_users.user_id
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\bot\middlewares\error_handler.py", line 18, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\bot\middlewares\admin_check.py", line 27, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\GameX\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\aiogram\dispatcher\event\handler.py", line 76, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "D:\bot\handlers\callbacks.py", line 75, in callback_block
+    await block_user(session, user_id, callback.from_user.id, "Blocked by admin")
+  File "D:\bot\db\crud.py", line 101, in block_user
+    await set_user_blocked(session, user_id, True)
+  File "D:\bot\db\crud.py", line 57, in set_user_blocked
+    result = await session.execute(select(User).where(User.id == user_id))
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\GameX\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sqlalchemy\ext\asyncio\session.py", line 652, in execute
+    result = await greenlet_spawn(
+             ^^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\Users\GameX\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sqlalchemy\util\concurrency.py", line 216, in greenlet_spawn
+    result = context.switch(value)
+  File "C:\Users\GameX\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sqlalchemy\orm\session.py", line 2555, in execute
+    return self._execute_internal(
+           ~~~~~~~~~~~~~~~~~~~~~~^
+        statement,
+        ^^^^^^^^^^
+    ...<4 lines>...
+        _add_event=_add_event,
+        ^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\GameX\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sqlalchemy\orm\session.py", line 2418, in _execute_internal
+    ) = compile_state_cls.orm_pre_session_exec(
+        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        self,
+        ^^^^^
+    ...<4 lines>...
+        False,
+        ^^^^^^
+    )
+    ^
+  File "C:\Users\GameX\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sqlalchemy\orm\context.py", line 632, in orm_pre_session_exec
+    session._autoflush()
+    ~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\GameX\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sqlalchemy\orm\session.py", line 3282, in _autoflush
+    raise e.with_traceback(sys.exc_info()[2])
+  File "C:\Users\GameX\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sqlalchemy\orm\session.py", line 3271, in _autoflush
+    self.flush()
+    ~~~~~~~~~~^^
+  File "C:\Users\GameX\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sqlalchemy\orm\session.py", line 4626, in flush
+    self._flush(objects)
+    ~~~~~~~~~~~^^^^^^^^^
+  File "<sqlalchemy generated warned() wrapper for sqlalchemy.orm.session.Session._flush>", line 2, in _flush
+    return target(fn, self, objects=objects)
+  File "C:\Users\GameX\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sqlalchemy\util\deprecations.py", line 281, in warned
+    return fn(*args, **kwargs)  # type: ignore[no-any-return]
+  File "C:\Users\GameX\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sqlalchemy\orm\session.py", line 4769, in _flush
+    with util.safe_reraise():
+         ~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\GameX\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sqlalchemy\util\langhelpers.py", line 166, in __exit__
+    raise exc_value.with_traceback(exc_tb)
+  File "C:\Users\GameX\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sqlalchemy\orm\session.py", line 4730, in _flush
+    flush_context.execute()
+    ~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\GameX\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sqlalchemy\orm\unitofwork.py", line 467, in execute
+    rec.execute(self)
+    ~~~~~~~~~~~^^^^^^
+  File "C:\Users\GameX\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sqlalchemy\orm\unitofwork.py", line 643, in execute
+    util.preloaded.orm_persistence._save_obj(
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        self.mapper,
+        ^^^^^^^^^^^^
+        uow.states_for_mapper_hierarchy(self.mapper, False, False),
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        uow,
+        ^^^^
+    )
+    ^
+  File "C:\Users\GameX\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sqlalchemy\orm\persistence.py", line 92, in _save_obj
+    _emit_insert_statements(
+    ~~~~~~~~~~~~~~~~~~~~~~~^
+        base_mapper,
+        ^^^^^^^^^^^^
+    ...<3 lines>...
+        insert,
+        ^^^^^^^
+    )
+    ^
+  File "C:\Users\GameX\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sqlalchemy\orm\persistence.py", line 1250, in _emit_insert_statements
+    result = connection.execute(
+        statement,
+        params,
+        execution_options=execution_options,
+    )
+  File "C:\Users\GameX\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sqlalchemy\engine\base.py", line 1494, in execute
+    return meth(
+        self,
+        distilled_parameters,
+        execution_options or NO_OPTIONS,
+    )
+  File "C:\Users\GameX\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sqlalchemy\sql\elements.py", line 534, in _execute_on_connection
+    return connection._execute_clauseelement(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        self, distilled_params, execution_options
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\GameX\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sqlalchemy\engine\base.py", line 1714, in _execute_clauseelement
+    ret = self._execute_context(
+        dialect,
+    ...<9 lines>...
+        param_dict=param_dict,
+    )
+  File "C:\Users\GameX\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sqlalchemy\engine\base.py", line 1868, in _execute_context
+    return self._exec_single_context(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^
+        dialect, context, statement, parameters
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\GameX\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sqlalchemy\engine\base.py", line 1996, in _exec_single_context
+    self._handle_dbapi_exception(
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        e, str_statement, effective_parameters, cursor, context
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\GameX\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sqlalchemy\engine\base.py", line 2351, in _handle_dbapi_exception
+    raise sqlalchemy_exception.with_traceback(exc_info[2]) from e
+  File "C:\Users\GameX\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sqlalchemy\engine\base.py", line 1977, in _exec_single_context
+    self.dialect.do_execute(
+    ~~~~~~~~~~~~~~~~~~~~~~~^
+        cursor, str_statement, effective_parameters, context
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\GameX\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sqlalchemy\engine\default.py", line 1192, in do_execute
+    cursor.execute(statement, parameters)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\GameX\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sqlalchemy\connectors\asyncio.py", line 258, in execute
+    self._adapt_connection._handle_exception(error)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^
+  File "C:\Users\GameX\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sqlalchemy\connectors\asyncio.py", line 412, in _handle_exception
+    self._handle_exception_no_connection(self.dbapi, error)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\GameX\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sqlalchemy\dialects\sqlite\aiosqlite.py", line 237, in _handle_exception_no_connection
+    super()._handle_exception_no_connection(dbapi, error)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "C:\Users\GameX\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sqlalchemy\connectors\asyncio.py", line 409, in _handle_exception_no_connection
+    raise error.with_traceback(exc_info[2])
+  File "C:\Users\GameX\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sqlalchemy\connectors\asyncio.py", line 256, in execute
+    return await_(self._execute_async(operation, parameters))
+  File "C:\Users\GameX\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sqlalchemy\util\concurrency.py", line 171, in await_
+    return current.parent.switch(awaitable)  # type: ignore[no-any-return]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^
+  File "C:\Users\GameX\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sqlalchemy\util\concurrency.py", line 209, in greenlet_spawn
+    value = await result
+            ^^^^^^^^^^^^
+  File "C:\Users\GameX\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sqlalchemy\connectors\asyncio.py", line 279, in _execute_async
+    result = await self._cursor.execute(operation, parameters)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\GameX\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\aiosqlite\cursor.py", line 40, in execute
+    await self._execute(self._cursor.execute, sql, parameters)
+  File "C:\Users\GameX\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\aiosqlite\cursor.py", line 32, in _execute
+    return await self._conn._execute(fn, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\GameX\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\aiosqlite\core.py", line 160, in _execute
+    return await future
+           ^^^^^^^^^^^^
+  File "C:\Users\GameX\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\aiosqlite\core.py", line 63, in _connection_worker_thread
+    result = function()
+sqlalchemy.exc.IntegrityError: (raised as a result of Query-invoked autoflush; consider using a session.no_autoflush block if this flush is occurring prematurely)
+(sqlite3.IntegrityError) UNIQUE constraint failed: blocked_users.user_id
+[SQL: INSERT INTO blocked_users (user_id, blocked_by, reason, created_at) VALUES (?, ?, ?, ?)]
+[parameters: (1261322625, 7696954002, 'Blocked by admin', '2026-11-26 22:53:08.568356')]
+(Background on this error at: https://sqlalche.me/e/21/gkpj)
+2026-11-27 00:53:08 | INFO     | aiogram.event | Update id=36689294 is not handled. Duration 79 ms by bot id=9217436991
+2026-11-27 00:53:08 | ERROR    | aiogram.event | Cause exception while process update id=36689294 by bot id=9217436991
+PendingRollbackError: This Session's transaction has been rolled back due to a previous exception during flush. To begin a new transaction with this Session, first issue Session.rollback(). Original exception was: (raised as a result of Query-invoked autoflush; consider using a session.no_autoflush block if this flush is occurring prematurely)
+(sqlite3.IntegrityError) UNIQUE constraint failed: blocked_users.user_id
+[SQL: INSERT INTO blocked_users (user_id, blocked_by, reason, created_at) VALUES (?, ?, ?, ?)]
+[parameters: (1261322625, 7696954002, 'Blocked by admin', '2026-11-26 22:53:08.568356')]
+(Background on this error at: https://sqlalche.me/e/21/gkpj) (Background on this error at: https://sqlalche.me/e/21/7s2a)
+Traceback (most recent call last):
+  File "C:\Users\GameX\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\aiogram\dispatcher\dispatcher.py", line 387, in _process_update
+    response = await self.feed_update(bot, update, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\GameX\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\aiogram\dispatcher\dispatcher.py", line 170, in feed_update
+    response = await self.update.wrap_outer_middleware(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<8 lines>...
+    )
+    ^
+  File "C:\Users\GameX\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\aiogram\dispatcher\middlewares\error.py", line 27, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\GameX\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\aiogram\dispatcher\middlewares\user_context.py", line 60, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\GameX\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\aiogram\fsm\middleware.py", line 55, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\GameX\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\aiogram\dispatcher\dispatcher.py", line 200, in _trigger_update
+    return await self.update.trigger(update, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\GameX\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\aiogram\dispatcher\event\telegram.py", line 126, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\GameX\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\aiogram\dispatcher\event\handler.py", line 76, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\GameX\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\aiogram\dispatcher\dispatcher.py", line 350, in _listen_update
+    return await self.propagate_event(update_type=update_type, event=event, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\GameX\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\aiogram\dispatcher\router.py", line 179, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\GameX\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\aiogram\dispatcher\router.py", line 171, in _wrapped
+    return await self._propagate_event(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+    )
+    ^
+  File "C:\Users\GameX\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\aiogram\dispatcher\router.py", line 207, in _propagate_event
+    response = await router.propagate_event(update_type=update_type, event=event, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\GameX\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\aiogram\dispatcher\router.py", line 179, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\GameX\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\aiogram\dispatcher\router.py", line 171, in _wrapped
+    return await self._propagate_event(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+    )
+    ^
+  File "C:\Users\GameX\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\aiogram\dispatcher\router.py", line 199, in _propagate_event
+    response = await observer.trigger(event, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\GameX\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\aiogram\dispatcher\event\telegram.py", line 126, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\bot\middlewares\db_session.py", line 21, in __call__
+    await session.commit()
+  File "C:\Users\GameX\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sqlalchemy\ext\asyncio\session.py", line 1309, in commit
+    await greenlet_spawn(self.sync_session.commit)
+  File "C:\Users\GameX\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sqlalchemy\util\concurrency.py", line 203, in greenlet_spawn
+    result = context.switch(*args, **kwargs)
+  File "C:\Users\GameX\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sqlalchemy\orm\session.py", line 2177, in commit
+    trans.commit(_to_root=True)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "<sqlalchemy generated _go() wrapper for sqlalchemy.orm.session.SessionTransaction.commit>", line 2, in commit
+    return target(fn, self, _to_root=_to_root)
+  File "C:\Users\GameX\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sqlalchemy\orm\state_changes.py", line 101, in _go
+    self._raise_for_prerequisite_state(fn.__name__, current_state)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\GameX\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sqlalchemy\orm\session.py", line 988, in _raise_for_prerequisite_state
+    raise sa_exc.PendingRollbackError(
+    ...<6 lines>...
+    )
+sqlalchemy.exc.PendingRollbackError: This Session's transaction has been rolled back due to a previous exception during flush. To begin a new transaction with this Session, first issue Session.rollback(). Original exception was: (raised as a result of Query-invoked autoflush; consider using a session.no_autoflush block if this flush is occurring prematurely)
+(sqlite3.IntegrityError) UNIQUE constraint failed: blocked_users.user_id
+[SQL: INSERT INTO blocked_users (user_id, blocked_by, reason, created_at) VALUES (?, ?, ?, ?)]
+[parameters: (1261322625, 7696954002, 'Blocked by admin', '2026-11-26 22:53:08.568356')]
+(Background on this error at: https://sqlalche.me/e/21/gkpj) (Background on this error at: https://sqlalche.me/e/21/7s2a)
+2026-11-27 00:53:11 | ERROR    | middlewares.error_handler | Unhandled error in handler
+Traceback (most recent call last):
+  File "C:\Users\GameX\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sqlalchemy\engine\base.py", line 1977, in _exec_single_context
+    self.dialect.do_execute(
+    ~~~~~~~~~~~~~~~~~~~~~~~^
+        cursor, str_statement, effective_parameters, context
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\GameX\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sqlalchemy\engine\default.py", line 1192, in do_execute
+    cursor.execute(statement, parameters)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\GameX\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sqlalchemy\connectors\asyncio.py", line 258, in execute
+    self._adapt_connection._handle_exception(error)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^
+  File "C:\Users\GameX\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sqlalchemy\connectors\asyncio.py", line 412, in _handle_exception
+    self._handle_exception_no_connection(self.dbapi, error)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\GameX\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sqlalchemy\dialects\sqlite\aiosqlite.py", line 237, in _handle_exception_no_connection
+    super()._handle_exception_no_connection(dbapi, error)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "C:\Users\GameX\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sqlalchemy\connectors\asyncio.py", line 409, in _handle_exception_no_connection
+    raise error.with_traceback(exc_info[2])
+  File "C:\Users\GameX\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sqlalchemy\connectors\asyncio.py", line 256, in execute
+    return await_(self._execute_async(operation, parameters))
+  File "C:\Users\GameX\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sqlalchemy\util\concurrency.py", line 171, in await_
+    return current.parent.switch(awaitable)  # type: ignore[no-any-return]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^
+  File "C:\Users\GameX\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sqlalchemy\util\concurrency.py", line 209, in greenlet_spawn
+    value = await result
+            ^^^^^^^^^^^^
+  File "C:\Users\GameX\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sqlalchemy\connectors\asyncio.py", line 279, in _execute_async
+    result = await self._cursor.execute(operation, parameters)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\GameX\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\aiosqlite\cursor.py", line 40, in execute
+    await self._execute(self._cursor.execute, sql, parameters)
+  File "C:\Users\GameX\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\aiosqlite\cursor.py", line 32, in _execute
+    return await self._conn._execute(fn, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\GameX\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\aiosqlite\core.py", line 160, in _execute
+    return await future
+           ^^^^^^^^^^^^
+  File "C:\Users\GameX\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\aiosqlite\core.py", line 63, in _connection_worker_thread
+    result = function()
+sqlite3.IntegrityError: UNIQUE constraint failed: blocked_users.user_id
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\bot\middlewares\error_handler.py", line 18, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\bot\middlewares\admin_check.py", line 27, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\GameX\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\aiogram\dispatcher\event\handler.py", line 76, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "D:\bot\handlers\callbacks.py", line 75, in callback_block
+    await block_user(session, user_id, callback.from_user.id, "Blocked by admin")
+  File "D:\bot\db\crud.py", line 101, in block_user
+    await set_user_blocked(session, user_id, True)
+  File "D:\bot\db\crud.py", line 57, in set_user_blocked
+    result = await session.execute(select(User).where(User.id == user_id))
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\GameX\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sqlalchemy\ext\asyncio\session.py", line 652, in execute
+    result = await greenlet_spawn(
+             ^^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "C:\Users\GameX\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sqlalchemy\util\concurrency.py", line 216, in greenlet_spawn
+    result = context.switch(value)
+  File "C:\Users\GameX\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sqlalchemy\orm\session.py", line 2555, in execute
+    return self._execute_internal(
+           ~~~~~~~~~~~~~~~~~~~~~~^
+        statement,
+        ^^^^^^^^^^
+    ...<4 lines>...
+        _add_event=_add_event,
+        ^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\GameX\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sqlalchemy\orm\session.py", line 2418, in _execute_internal
+    ) = compile_state_cls.orm_pre_session_exec(
+        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        self,
+        ^^^^^
+    ...<4 lines>...
+        False,
+        ^^^^^^
+    )
+    ^
+  File "C:\Users\GameX\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sqlalchemy\orm\context.py", line 632, in orm_pre_session_exec
+    session._autoflush()
+    ~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\GameX\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sqlalchemy\orm\session.py", line 3282, in _autoflush
+    raise e.with_traceback(sys.exc_info()[2])
+  File "C:\Users\GameX\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sqlalchemy\orm\session.py", line 3271, in _autoflush
+    self.flush()
+    ~~~~~~~~~~^^
+  File "C:\Users\GameX\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sqlalchemy\orm\session.py", line 4626, in flush
+    self._flush(objects)
+    ~~~~~~~~~~~^^^^^^^^^
+  File "<sqlalchemy generated warned() wrapper for sqlalchemy.orm.session.Session._flush>", line 2, in _flush
+    return target(fn, self, objects=objects)
+  File "C:\Users\GameX\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sqlalchemy\util\deprecations.py", line 281, in warned
+    return fn(*args, **kwargs)  # type: ignore[no-any-return]
+  File "C:\Users\GameX\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sqlalchemy\orm\session.py", line 4769, in _flush
+    with util.safe_reraise():
+         ~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\GameX\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sqlalchemy\util\langhelpers.py", line 166, in __exit__
+    raise exc_value.with_traceback(exc_tb)
+  File "C:\Users\GameX\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sqlalchemy\orm\session.py", line 4730, in _flush
+    flush_context.execute()
+    ~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\GameX\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sqlalchemy\orm\unitofwork.py", line 467, in execute
+    rec.execute(self)
+    ~~~~~~~~~~~^^^^^^
+  File "C:\Users\GameX\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sqlalchemy\orm\unitofwork.py", line 643, in execute
+    util.preloaded.orm_persistence._save_obj(
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        self.mapper,
+        ^^^^^^^^^^^^
+        uow.states_for_mapper_hierarchy(self.mapper, False, False),
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        uow,
+        ^^^^
+    )
+    ^
+  File "C:\Users\GameX\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sqlalchemy\orm\persistence.py", line 92, in _save_obj
+    _emit_insert_statements(
+    ~~~~~~~~~~~~~~~~~~~~~~~^
+        base_mapper,
+        ^^^^^^^^^^^^
+    ...<3 lines>...
+        insert,
+        ^^^^^^^
+    )
+    ^
+  File "C:\Users\GameX\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sqlalchemy\orm\persistence.py", line 1250, in _emit_insert_statements
+    result = connection.execute(
+        statement,
+        params,
+        execution_options=execution_options,
+    )
+  File "C:\Users\GameX\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sqlalchemy\engine\base.py", line 1494, in execute
+    return meth(
+        self,
+        distilled_parameters,
+        execution_options or NO_OPTIONS,
+    )
+  File "C:\Users\GameX\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sqlalchemy\sql\elements.py", line 534, in _execute_on_connection
+    return connection._execute_clauseelement(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        self, distilled_params, execution_options
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\GameX\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sqlalchemy\engine\base.py", line 1714, in _execute_clauseelement
+    ret = self._execute_context(
+        dialect,
+    ...<9 lines>...
+        param_dict=param_dict,
+    )
+  File "C:\Users\GameX\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sqlalchemy\engine\base.py", line 1868, in _execute_context
+    return self._exec_single_context(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^
+        dialect, context, statement, parameters
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\GameX\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sqlalchemy\engine\base.py", line 1996, in _exec_single_context
+    self._handle_dbapi_exception(
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        e, str_statement, effective_parameters, cursor, context
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\GameX\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sqlalchemy\engine\base.py", line 2351, in _handle_dbapi_exception
+    raise sqlalchemy_exception.with_traceback(exc_info[2]) from e
+  File "C:\Users\GameX\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sqlalchemy\engine\base.py", line 1977, in _exec_single_context
+    self.dialect.do_execute(
+    ~~~~~~~~~~~~~~~~~~~~~~~^
+        cursor, str_statement, effective_parameters, context
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\GameX\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sqlalchemy\engine\default.py", line 1192, in do_execute
+    cursor.execute(statement, parameters)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\GameX\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sqlalchemy\connectors\asyncio.py", line 258, in execute
+    self._adapt_connection._handle_exception(error)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^
+  File "C:\Users\GameX\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sqlalchemy\connectors\asyncio.py", line 412, in _handle_exception
+    self._handle_exception_no_connection(self.dbapi, error)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\GameX\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sqlalchemy\dialects\sqlite\aiosqlite.py", line 237, in _handle_exception_no_connection
+    super()._handle_exception_no_connection(dbapi, error)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "C:\Users\GameX\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sqlalchemy\connectors\asyncio.py", line 409, in _handle_exception_no_connection
+    raise error.with_traceback(exc_info[2])
+  File "C:\Users\GameX\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sqlalchemy\connectors\asyncio.py", line 256, in execute
+    return await_(self._execute_async(operation, parameters))
+  File "C:\Users\GameX\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sqlalchemy\util\concurrency.py", line 171, in await_
+    return current.parent.switch(awaitable)  # type: ignore[no-any-return]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^
+  File "C:\Users\GameX\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sqlalchemy\util\concurrency.py", line 209, in greenlet_spawn
+    value = await result
+            ^^^^^^^^^^^^
+  File "C:\Users\GameX\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sqlalchemy\connectors\asyncio.py", line 279, in _execute_async
+    result = await self._cursor.execute(operation, parameters)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\GameX\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\aiosqlite\cursor.py", line 40, in execute
+    await self._execute(self._cursor.execute, sql, parameters)
+  File "C:\Users\GameX\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\aiosqlite\cursor.py", line 32, in _execute
+    return await self._conn._execute(fn, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\GameX\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\aiosqlite\core.py", line 160, in _execute
+    return await future
+           ^^^^^^^^^^^^
+  File "C:\Users\GameX\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\aiosqlite\core.py", line 63, in _connection_worker_thread
+    result = function()
+sqlalchemy.exc.IntegrityError: (raised as a result of Query-invoked autoflush; consider using a session.no_autoflush block if this flush is occurring prematurely)
+(sqlite3.IntegrityError) UNIQUE constraint failed: blocked_users.user_id
+[SQL: INSERT INTO blocked_users (user_id, blocked_by, reason, created_at) VALUES (?, ?, ?, ?)]
+[parameters: (1261322625, 7696954002, 'Blocked by admin', '2026-11-26 22:53:11.774225')]
+(Background on this error at: https://sqlalche.me/e/21/gkpj)
+2026-11-27 00:53:11 | INFO     | aiogram.event | Update id=36689295 is not handled. Duration 56 ms by bot id=9217436991
+2026-11-27 00:53:11 | ERROR    | aiogram.event | Cause exception while process update id=36689295 by bot id=9217436991
+PendingRollbackError: This Session's transaction has been rolled back due to a previous exception during flush. To begin a new transaction with this Session, first issue Session.rollback(). Original exception was: (raised as a result of Query-invoked autoflush; consider using a session.no_autoflush block if this flush is occurring prematurely)
+(sqlite3.IntegrityError) UNIQUE constraint failed: blocked_users.user_id
+[SQL: INSERT INTO blocked_users (user_id, blocked_by, reason, created_at) VALUES (?, ?, ?, ?)]
+[parameters: (1261322625, 7696954002, 'Blocked by admin', '2026-11-26 22:53:11.774225')]
+(Background on this error at: https://sqlalche.me/e/21/gkpj) (Background on this error at: https://sqlalche.me/e/21/7s2a)
+Traceback (most recent call last):
+  File "C:\Users\GameX\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\aiogram\dispatcher\dispatcher.py", line 387, in _process_update
+    response = await self.feed_update(bot, update, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\GameX\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\aiogram\dispatcher\dispatcher.py", line 170, in feed_update
+    response = await self.update.wrap_outer_middleware(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<8 lines>...
+    )
+    ^
+  File "C:\Users\GameX\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\aiogram\dispatcher\middlewares\error.py", line 27, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\GameX\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\aiogram\dispatcher\middlewares\user_context.py", line 60, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\GameX\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\aiogram\fsm\middleware.py", line 55, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\GameX\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\aiogram\dispatcher\dispatcher.py", line 200, in _trigger_update
+    return await self.update.trigger(update, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\GameX\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\aiogram\dispatcher\event\telegram.py", line 126, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\GameX\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\aiogram\dispatcher\event\handler.py", line 76, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\GameX\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\aiogram\dispatcher\dispatcher.py", line 350, in _listen_update
+    return await self.propagate_event(update_type=update_type, event=event, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\GameX\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\aiogram\dispatcher\router.py", line 179, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\GameX\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\aiogram\dispatcher\router.py", line 171, in _wrapped
+    return await self._propagate_event(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+    )
+    ^
+  File "C:\Users\GameX\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\aiogram\dispatcher\router.py", line 207, in _propagate_event
+    response = await router.propagate_event(update_type=update_type, event=event, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\GameX\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\aiogram\dispatcher\router.py", line 179, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\GameX\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\aiogram\dispatcher\router.py", line 171, in _wrapped
+    return await self._propagate_event(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+    )
+    ^
+  File "C:\Users\GameX\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\aiogram\dispatcher\router.py", line 199, in _propagate_event
+    response = await observer.trigger(event, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\GameX\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\aiogram\dispatcher\event\telegram.py", line 126, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\bot\middlewares\db_session.py", line 21, in __call__
+    await session.commit()
+  File "C:\Users\GameX\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sqlalchemy\ext\asyncio\session.py", line 1309, in commit
+    await greenlet_spawn(self.sync_session.commit)
+  File "C:\Users\GameX\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sqlalchemy\util\concurrency.py", line 203, in greenlet_spawn
+    result = context.switch(*args, **kwargs)
+  File "C:\Users\GameX\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sqlalchemy\orm\session.py", line 2177, in commit
+    trans.commit(_to_root=True)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "<sqlalchemy generated _go() wrapper for sqlalchemy.orm.session.SessionTransaction.commit>", line 2, in commit
+    return target(fn, self, _to_root=_to_root)
+  File "C:\Users\GameX\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sqlalchemy\orm\state_changes.py", line 101, in _go
+    self._raise_for_prerequisite_state(fn.__name__, current_state)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\GameX\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sqlalchemy\orm\session.py", line 988, in _raise_for_prerequisite_state
+    raise sa_exc.PendingRollbackError(
+    ...<6 lines>...
+    )
+sqlalchemy.exc.PendingRollbackError: This Session's transaction has been rolled back due to a previous exception during flush. To begin a new transaction with this Session, first issue Session.rollback(). Original exception was: (raised as a result of Query-invoked autoflush; consider using a session.no_autoflush block if this flush is occurring prematurely)
+(sqlite3.IntegrityError) UNIQUE constraint failed: blocked_users.user_id
+[SQL: INSERT INTO blocked_users (user_id, blocked_by, reason, created_at) VALUES (?, ?, ?, ?)]
+[parameters: (1261322625, 7696954002, 'Blocked by admin', '2026-11-26 22:53:11.774225')]
+(Background on this error at: https://sqlalche.me/e/21/gkpj) (Background on this error at: https://sqlalche.me/e/21/7s2a)
+2026-11-27 00:56:03 | INFO     | root | Logging configured
+2026-11-27 00:56:03 | INFO     | __main__ | Database initialized
+2026-11-27 00:56:03 | INFO     | __main__ | Bot starting...
+2026-11-27 00:56:03 | INFO     | aiogram.dispatcher | Start polling
+2026-11-27 00:56:03 | INFO     | aiogram.dispatcher | Run polling for bot @slivpredlozka000bot id=9217436991 - 'связь с админом и предложка'
+2026-11-27 00:57:27 | INFO     | aiogram.event | Update id=36689296 is handled. Duration 165 ms by bot id=9217436991
+2026-11-27 00:57:28 | INFO     | handlers.user | Message from user 1261322625 forwarded to admin 7696954002
+2026-11-27 00:57:28 | INFO     | aiogram.event | Update id=36689297 is handled. Duration 211 ms by bot id=9217436991
+2026-11-27 00:57:34 | INFO     | aiogram.event | Update id=36689298 is handled. Duration 114 ms by bot id=9217436991
+2026-11-27 00:57:40 | INFO     | aiogram.event | Update id=36689299 is handled. Duration 67 ms by bot id=9217436991
+2026-11-27 00:57:42 | INFO     | handlers.user | Message from user 1261322625 forwarded to admin 7696954002
+2026-11-27 00:57:42 | INFO     | aiogram.event | Update id=36689300 is handled. Duration 203 ms by bot id=9217436991
+2026-11-27 00:58:59 | INFO     | aiogram.event | Update id=36689301 is handled. Duration 115 ms by bot id=9217436991
+2026-11-27 00:59:35 | INFO     | aiogram.event | Update id=36689302 is handled. Duration 71 ms by bot id=9217436991
+2026-11-27 01:00:04 | INFO     | aiogram.event | Update id=36689303 is handled. Duration 68 ms by bot id=9217436991
+2026-11-27 01:00:06 | INFO     | handlers.user | Message from user 1261322625 forwarded to admin 7696954002
+2026-11-27 01:00:06 | INFO     | aiogram.event | Update id=36689304 is handled. Duration 205 ms by bot id=9217436991
+2026-11-27 01:00:11 | INFO     | aiogram.event | Update id=36689305 is handled. Duration 120 ms by bot id=9217436991
+2026-11-27 01:00:14 | INFO     | aiogram.event | Update id=36689306 is handled. Duration 142 ms by bot id=9217436991
+2026-11-27 01:01:03 | INFO     | root | Logging configured
+2026-11-27 01:01:03 | INFO     | __main__ | Database initialized
+2026-11-27 01:01:03 | INFO     | __main__ | Bot starting...
+2026-11-27 01:01:03 | INFO     | aiogram.dispatcher | Start polling
+2026-11-27 01:01:04 | INFO     | aiogram.dispatcher | Run polling for bot @slivpredlozka000bot id=9217436991 - 'связь с админом и предложка'
+2026-11-27 01:01:42 | INFO     | aiogram.event | Update id=36689307 is handled. Duration 241 ms by bot id=9217436991
+2026-11-27 01:01:52 | INFO     | aiogram.event | Update id=36689308 is handled. Duration 78 ms by bot id=9217436991
+2026-11-27 01:03:23 | INFO     | aiogram.event | Update id=36689309 is handled. Duration 69 ms by bot id=9217436991
+2026-11-27 01:03:28 | INFO     | aiogram.event | Update id=36689310 is handled. Duration 88 ms by bot id=9217436991
+2026-11-27 01:03:46 | INFO     | aiogram.event | Update id=36689311 is handled. Duration 78 ms by bot id=9217436991
+2026-11-27 01:03:49 | INFO     | aiogram.event | Update id=36689312 is handled. Duration 65 ms by bot id=9217436991
+2026-11-27 01:12:03 | INFO     | root | Logging configured
+2026-11-27 01:12:03 | INFO     | __main__ | Database initialized
+2026-11-27 01:12:03 | INFO     | __main__ | Bot starting...
+2026-11-27 01:12:03 | INFO     | aiogram.dispatcher | Start polling
+2026-11-27 01:12:03 | INFO     | aiogram.dispatcher | Run polling for bot @slivpredlozka000bot id=9217436991 - 'связь с админом и предложка'
+2026-11-27 01:21:27 | INFO     | aiogram.event | Update id=36689313 is handled. Duration 183 ms by bot id=9217436991
+2026-11-27 01:21:43 | INFO     | aiogram.event | Update id=36689314 is handled. Duration 128 ms by bot id=9217436991
+2026-11-27 01:21:45 | INFO     | aiogram.event | Update id=36689315 is handled. Duration 146 ms by bot id=9217436991
+2026-11-27 01:21:49 | INFO     | aiogram.event | Update id=36689316 is handled. Duration 75 ms by bot id=9217436991
+2026-11-27 01:21:52 | INFO     | handlers.user | Message from user 1261322625 forwarded to admin 7696954002
+2026-11-27 01:21:52 | INFO     | aiogram.event | Update id=36689317 is handled. Duration 248 ms by bot id=9217436991
+2026-11-27 01:21:58 | INFO     | aiogram.event | Update id=36689318 is handled. Duration 141 ms by bot id=9217436991
+2026-11-27 01:22:06 | INFO     | aiogram.event | Update id=36689319 is handled. Duration 71 ms by bot id=9217436991
+2026-11-27 01:22:08 | INFO     | handlers.user | Blocked user 1261322625 tried to send message
+2026-11-27 01:22:08 | INFO     | aiogram.event | Update id=36689320 is handled. Duration 87 ms by bot id=9217436991
+2026-11-27 01:22:09 | INFO     | handlers.user | Blocked user 1261322625 tried to send message
+2026-11-27 01:22:09 | INFO     | aiogram.event | Update id=36689321 is handled. Duration 77 ms by bot id=9217436991
+2026-11-27 01:22:10 | INFO     | handlers.user | Blocked user 1261322625 tried to send message
+2026-11-27 01:22:10 | INFO     | aiogram.event | Update id=36689322 is handled. Duration 77 ms by bot id=9217436991
+2026-11-27 01:22:17 | INFO     | aiogram.event | Update id=36689323 is handled. Duration 126 ms by bot id=9217436991
+2026-11-27 01:22:20 | INFO     | aiogram.event | Update id=36689324 is handled. Duration 87 ms by bot id=9217436991
+2026-11-27 01:22:22 | INFO     | aiogram.event | Update id=36689325 is handled. Duration 137 ms by bot id=9217436991
+2026-11-27 01:22:23 | INFO     | handlers.user | Message from user 7696954002 forwarded to admin 7696954002
+2026-11-27 01:22:23 | INFO     | aiogram.event | Update id=36689326 is handled. Duration 305 ms by bot id=9217436991
+2026-11-27 01:22:26 | INFO     | aiogram.event | Update id=36689327 is handled. Duration 178 ms by bot id=9217436991
+2026-11-27 01:22:30 | INFO     | aiogram.event | Update id=36689328 is handled. Duration 90 ms by bot id=9217436991
+2026-11-27 01:22:31 | INFO     | handlers.user | Blocked user 7696954002 tried to send message
+2026-11-27 01:22:31 | INFO     | aiogram.event | Update id=36689329 is handled. Duration 70 ms by bot id=9217436991
+2026-11-27 01:22:35 | INFO     | aiogram.event | Update id=36689330 is handled. Duration 145 ms by bot id=9217436991
+2026-11-27 01:22:50 | INFO     | aiogram.event | Update id=36689331 is handled. Duration 81 ms by bot id=9217436991
+2026-11-27 08:01:57 | INFO     | root | Logging configured
+2026-11-27 08:01:57 | INFO     | __main__ | Database initialized
+2026-11-27 08:01:57 | INFO     | __main__ | Bot starting...
+2026-11-27 08:01:57 | INFO     | aiogram.dispatcher | Start polling
+2026-11-27 08:01:58 | INFO     | aiogram.dispatcher | Run polling for bot @slivpredlozka000bot id=9217436991 - 'Связь и предложка 📨'
+2026-11-27 08:01:58 | INFO     | aiogram.event | Update id=36689338 is handled. Duration 199 ms by bot id=9217436991
+2026-11-27 08:01:58 | INFO     | aiogram.event | Update id=36689336 is handled. Duration 201 ms by bot id=9217436991
+2026-11-27 08:01:58 | INFO     | handlers.user | Message from user 1261322625 forwarded to admin 7696954002
+2026-11-27 08:01:58 | INFO     | aiogram.event | Update id=36689332 is handled. Duration 219 ms by bot id=9217436991
+2026-11-27 08:01:58 | INFO     | aiogram.event | Update id=36689337 is handled. Duration 242 ms by bot id=9217436991
+2026-11-27 08:01:58 | ERROR    | middlewares.error_handler | Unhandled error in handler
+Traceback (most recent call last):
+  File "C:\Users\GameX\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sqlalchemy\engine\base.py", line 1977, in _exec_single_context
+    self.dialect.do_execute(
+    ~~~~~~~~~~~~~~~~~~~~~~~^
+        cursor, str_statement, effective_parameters, context
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\GameX\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sqlalchemy\engine\default.py", line 1192, in do_execute
+    cursor.execute(statement, parameters)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\GameX\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sqlalchemy\connectors\asyncio.py", line 258, in execute
+    self._adapt_connection._handle_exception(error)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^
+  File "C:\Users\GameX\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sqlalchemy\connectors\asyncio.py", line 412, in _handle_exception
+    self._handle_exception_no_connection(self.dbapi, error)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\GameX\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sqlalchemy\dialects\sqlite\aiosqlite.py", line 237, in _handle_exception_no_connection
+    super()._handle_exception_no_connection(dbapi, error)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "C:\Users\GameX\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sqlalchemy\connectors\asyncio.py", line 409, in _handle_exception_no_connection
+    raise error.with_traceback(exc_info[2])
+  File "C:\Users\GameX\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sqlalchemy\connectors\asyncio.py", line 256, in execute
+    return await_(self._execute_async(operation, parameters))
+  File "C:\Users\GameX\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sqlalchemy\util\concurrency.py", line 171, in await_
+    return current.parent.switch(awaitable)  # type: ignore[no-any-return]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^
+  File "C:\Users\GameX\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sqlalchemy\util\concurrency.py", line 209, in greenlet_spawn
+    value = await result
+            ^^^^^^^^^^^^
+  File "C:\Users\GameX\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sqlalchemy\connectors\asyncio.py", line 279, in _execute_async
+    result = await self._cursor.execute(operation, parameters)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\GameX\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\aiosqlite\cursor.py", line 40, in execute
+    await self._execute(self._cursor.execute, sql, parameters)
+  File "C:\Users\GameX\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\aiosqlite\cursor.py", line 32, in _execute
+    return await self._conn._execute(fn, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\GameX\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\aiosqlite\core.py", line 160, in _execute
+    return await future
+           ^^^^^^^^^^^^
+  File "C:\Users\GameX\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\aiosqlite\core.py", line 63, in _connection_worker_thread
+    result = function()
+sqlite3.IntegrityError: UNIQUE constraint failed: users.id
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\bot\middlewares\error_handler.py", line 18, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\bot\middlewares\rate_limit.py", line 42, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\bot\middlewares\admin_check.py", line 27, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\GameX\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\aiogram\dispatcher\event\handler.py", line 76, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "D:\bot\handlers\user.py", line 141, in handle_all_messages
+    await get_or_create_user(
+    ...<5 lines>...
+    )
+  File "D:\bot\db\crud.py", line 27, in get_or_create_user
+    await session.flush()
+  File "C:\Users\GameX\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sqlalchemy\ext\asyncio\session.py", line 1031, in flush
+    await greenlet_spawn(self.sync_session.flush, objects=objects)
+  File "C:\Users\GameX\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sqlalchemy\util\concurrency.py", line 216, in greenlet_spawn
+    result = context.switch(value)
+  File "C:\Users\GameX\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sqlalchemy\orm\session.py", line 4626, in flush
+    self._flush(objects)
+    ~~~~~~~~~~~^^^^^^^^^
+  File "<sqlalchemy generated warned() wrapper for sqlalchemy.orm.session.Session._flush>", line 2, in _flush
+    return target(fn, self, objects=objects)
+  File "C:\Users\GameX\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sqlalchemy\util\deprecations.py", line 281, in warned
+    return fn(*args, **kwargs)  # type: ignore[no-any-return]
+  File "C:\Users\GameX\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sqlalchemy\orm\session.py", line 4769, in _flush
+    with util.safe_reraise():
+         ~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\GameX\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sqlalchemy\util\langhelpers.py", line 166, in __exit__
+    raise exc_value.with_traceback(exc_tb)
+  File "C:\Users\GameX\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sqlalchemy\orm\session.py", line 4730, in _flush
+    flush_context.execute()
+    ~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\GameX\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sqlalchemy\orm\unitofwork.py", line 467, in execute
+    rec.execute(self)
+    ~~~~~~~~~~~^^^^^^
+  File "C:\Users\GameX\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sqlalchemy\orm\unitofwork.py", line 643, in execute
+    util.preloaded.orm_persistence._save_obj(
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        self.mapper,
+        ^^^^^^^^^^^^
+        uow.states_for_mapper_hierarchy(self.mapper, False, False),
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        uow,
+        ^^^^
+    )
+    ^
+  File "C:\Users\GameX\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sqlalchemy\orm\persistence.py", line 92, in _save_obj
+    _emit_insert_statements(
+    ~~~~~~~~~~~~~~~~~~~~~~~^
+        base_mapper,
+        ^^^^^^^^^^^^
+    ...<3 lines>...
+        insert,
+        ^^^^^^^
+    )
+    ^
+  File "C:\Users\GameX\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sqlalchemy\orm\persistence.py", line 1065, in _emit_insert_statements
+    result = connection.execute(
+        statement, multiparams, execution_options=execution_options
+    )
+  File "C:\Users\GameX\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sqlalchemy\engine\base.py", line 1494, in execute
+    return meth(
+        self,
+        distilled_parameters,
+        execution_options or NO_OPTIONS,
+    )
+  File "C:\Users\GameX\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sqlalchemy\sql\elements.py", line 534, in _execute_on_connection
+    return connection._execute_clauseelement(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        self, distilled_params, execution_options
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\GameX\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sqlalchemy\engine\base.py", line 1714, in _execute_clauseelement
+    ret = self._execute_context(
+        dialect,
+    ...<9 lines>...
+        param_dict=param_dict,
+    )
+  File "C:\Users\GameX\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sqlalchemy\engine\base.py", line 1868, in _execute_context
+    return self._exec_single_context(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^
+        dialect, context, statement, parameters
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\GameX\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sqlalchemy\engine\base.py", line 1996, in _exec_single_context
+    self._handle_dbapi_exception(
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        e, str_statement, effective_parameters, cursor, context
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\GameX\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sqlalchemy\engine\base.py", line 2351, in _handle_dbapi_exception
+    raise sqlalchemy_exception.with_traceback(exc_info[2]) from e
+  File "C:\Users\GameX\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sqlalchemy\engine\base.py", line 1977, in _exec_single_context
+    self.dialect.do_execute(
+    ~~~~~~~~~~~~~~~~~~~~~~~^
+        cursor, str_statement, effective_parameters, context
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\GameX\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sqlalchemy\engine\default.py", line 1192, in do_execute
+    cursor.execute(statement, parameters)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\GameX\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sqlalchemy\connectors\asyncio.py", line 258, in execute
+    self._adapt_connection._handle_exception(error)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^
+  File "C:\Users\GameX\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sqlalchemy\connectors\asyncio.py", line 412, in _handle_exception
+    self._handle_exception_no_connection(self.dbapi, error)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\GameX\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sqlalchemy\dialects\sqlite\aiosqlite.py", line 237, in _handle_exception_no_connection
+    super()._handle_exception_no_connection(dbapi, error)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "C:\Users\GameX\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sqlalchemy\connectors\asyncio.py", line 409, in _handle_exception_no_connection
+    raise error.with_traceback(exc_info[2])
+  File "C:\Users\GameX\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sqlalchemy\connectors\asyncio.py", line 256, in execute
+    return await_(self._execute_async(operation, parameters))
+  File "C:\Users\GameX\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sqlalchemy\util\concurrency.py", line 171, in await_
+    return current.parent.switch(awaitable)  # type: ignore[no-any-return]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^
+  File "C:\Users\GameX\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sqlalchemy\util\concurrency.py", line 209, in greenlet_spawn
+    value = await result
+            ^^^^^^^^^^^^
+  File "C:\Users\GameX\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sqlalchemy\connectors\asyncio.py", line 279, in _execute_async
+    result = await self._cursor.execute(operation, parameters)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\GameX\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\aiosqlite\cursor.py", line 40, in execute
+    await self._execute(self._cursor.execute, sql, parameters)
+  File "C:\Users\GameX\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\aiosqlite\cursor.py", line 32, in _execute
+    return await self._conn._execute(fn, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\GameX\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\aiosqlite\core.py", line 160, in _execute
+    return await future
+           ^^^^^^^^^^^^
+  File "C:\Users\GameX\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\aiosqlite\core.py", line 63, in _connection_worker_thread
+    result = function()
+sqlalchemy.exc.IntegrityError: (sqlite3.IntegrityError) UNIQUE constraint failed: users.id
+[SQL: INSERT INTO users (id, username, first_name, last_name, is_blocked, created_at) VALUES (?, ?, ?, ?, ?, ?)]
+[parameters: (6234833632, 'che_pyx', 'Чепух', None, 0, '2026-11-27 06:01:58.321611')]
+(Background on this error at: https://sqlalche.me/e/21/gkpj)
+2026-11-27 08:01:58 | INFO     | aiogram.event | Update id=36689334 is handled. Duration 277 ms by bot id=9217436991
+2026-11-27 08:01:58 | INFO     | aiogram.event | Update id=36689335 is not handled. Duration 338 ms by bot id=9217436991
+2026-11-27 08:01:58 | ERROR    | aiogram.event | Cause exception while process update id=36689335 by bot id=9217436991
+PendingRollbackError: This Session's transaction has been rolled back due to a previous exception during flush. To begin a new transaction with this Session, first issue Session.rollback(). Original exception was: (sqlite3.IntegrityError) UNIQUE constraint failed: users.id
+[SQL: INSERT INTO users (id, username, first_name, last_name, is_blocked, created_at) VALUES (?, ?, ?, ?, ?, ?)]
+[parameters: (6234833632, 'che_pyx', 'Чепух', None, 0, '2026-11-27 06:01:58.321611')]
+(Background on this error at: https://sqlalche.me/e/21/gkpj) (Background on this error at: https://sqlalche.me/e/21/7s2a)
+Traceback (most recent call last):
+  File "C:\Users\GameX\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\aiogram\dispatcher\dispatcher.py", line 387, in _process_update
+    response = await self.feed_update(bot, update, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\GameX\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\aiogram\dispatcher\dispatcher.py", line 170, in feed_update
+    response = await self.update.wrap_outer_middleware(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<8 lines>...
+    )
+    ^
+  File "C:\Users\GameX\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\aiogram\dispatcher\middlewares\error.py", line 27, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\GameX\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\aiogram\dispatcher\middlewares\user_context.py", line 60, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\GameX\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\aiogram\fsm\middleware.py", line 55, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\GameX\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\aiogram\dispatcher\dispatcher.py", line 200, in _trigger_update
+    return await self.update.trigger(update, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\GameX\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\aiogram\dispatcher\event\telegram.py", line 126, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\GameX\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\aiogram\dispatcher\event\handler.py", line 76, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\GameX\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\aiogram\dispatcher\dispatcher.py", line 350, in _listen_update
+    return await self.propagate_event(update_type=update_type, event=event, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\GameX\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\aiogram\dispatcher\router.py", line 179, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\GameX\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\aiogram\dispatcher\router.py", line 171, in _wrapped
+    return await self._propagate_event(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+    )
+    ^
+  File "C:\Users\GameX\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\aiogram\dispatcher\router.py", line 207, in _propagate_event
+    response = await router.propagate_event(update_type=update_type, event=event, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\GameX\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\aiogram\dispatcher\router.py", line 179, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\GameX\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\aiogram\dispatcher\router.py", line 171, in _wrapped
+    return await self._propagate_event(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+    )
+    ^
+  File "C:\Users\GameX\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\aiogram\dispatcher\router.py", line 199, in _propagate_event
+    response = await observer.trigger(event, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\GameX\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\aiogram\dispatcher\event\telegram.py", line 126, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\bot\middlewares\db_session.py", line 21, in __call__
+    await session.commit()
+  File "C:\Users\GameX\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sqlalchemy\ext\asyncio\session.py", line 1309, in commit
+    await greenlet_spawn(self.sync_session.commit)
+  File "C:\Users\GameX\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sqlalchemy\util\concurrency.py", line 203, in greenlet_spawn
+    result = context.switch(*args, **kwargs)
+  File "C:\Users\GameX\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sqlalchemy\orm\session.py", line 2177, in commit
+    trans.commit(_to_root=True)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "<sqlalchemy generated _go() wrapper for sqlalchemy.orm.session.SessionTransaction.commit>", line 2, in commit
+    return target(fn, self, _to_root=_to_root)
+  File "C:\Users\GameX\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sqlalchemy\orm\state_changes.py", line 101, in _go
+    self._raise_for_prerequisite_state(fn.__name__, current_state)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\GameX\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\sqlalchemy\orm\session.py", line 988, in _raise_for_prerequisite_state
+    raise sa_exc.PendingRollbackError(
+    ...<6 lines>...
+    )
+sqlalchemy.exc.PendingRollbackError: This Session's transaction has been rolled back due to a previous exception during flush. To begin a new transaction with this Session, first issue Session.rollback(). Original exception was: (sqlite3.IntegrityError) UNIQUE constraint failed: users.id
+[SQL: INSERT INTO users (id, username, first_name, last_name, is_blocked, created_at) VALUES (?, ?, ?, ?, ?, ?)]
+[parameters: (6234833632, 'che_pyx', 'Чепух', None, 0, '2026-11-27 06:01:58.321611')]
+(Background on this error at: https://sqlalche.me/e/21/gkpj) (Background on this error at: https://sqlalche.me/e/21/7s2a)
+2026-11-27 08:01:58 | INFO     | aiogram.event | Update id=36689333 is handled. Duration 369 ms by bot id=9217436991
+2026-11-27 08:03:11 | INFO     | aiogram.event | Update id=36689339 is handled. Duration 135 ms by bot id=9217436991
+2026-11-27 08:03:15 | INFO     | handlers.user | Message from user 6234833632 forwarded to admin 7696954002
+2026-11-27 08:03:16 | INFO     | aiogram.event | Update id=36689340 is handled. Duration 245 ms by bot id=9217436991
+2026-11-27 08:03:22 | INFO     | aiogram.event | Update id=36689341 is handled. Duration 72 ms by bot id=9217436991
+2026-11-27 08:03:24 | INFO     | aiogram.event | Update id=36689342 is handled. Duration 96 ms by bot id=9217436991
+2026-11-27 08:03:29 | INFO     | handlers.user | Message from user 6234833632 forwarded to admin 7696954002
+2026-11-27 08:03:29 | INFO     | aiogram.event | Update id=36689343 is handled. Duration 232 ms by bot id=9217436991
+2026-11-27 08:03:34 | INFO     | aiogram.event | Update id=36689344 is handled. Duration 236 ms by bot id=9217436991
+2026-11-27 08:03:36 | INFO     | root | Logging configured
+2026-11-27 08:03:36 | INFO     | __main__ | Database initialized
+2026-11-27 08:03:36 | INFO     | __main__ | Bot starting...
+2026-11-27 08:03:36 | INFO     | aiogram.dispatcher | Start polling
+2026-11-27 08:03:36 | INFO     | aiogram.dispatcher | Run polling for bot @slivpredlozka000bot id=9217436991 - 'Связь и предложка 📨'
+2026-11-27 08:03:36 | ERROR    | aiogram.dispatcher | Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-11-27 08:03:36 | WARNING  | aiogram.dispatcher | Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 9217436991)
+2026-11-27 08:03:37 | INFO     | aiogram.dispatcher | Connection established (tryings = 1, bot id = 9217436991)
+2026-11-27 08:03:38 | INFO     | aiogram.event | Update id=36689345 is handled. Duration 309 ms by bot id=9217436991
+2026-11-27 08:03:40 | ERROR    | aiogram.dispatcher | Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-11-27 08:03:40 | WARNING  | aiogram.dispatcher | Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 9217436991)
+2026-11-27 08:03:41 | ERROR    | aiogram.dispatcher | Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-11-27 08:03:41 | WARNING  | aiogram.dispatcher | Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 9217436991)
+2026-11-27 08:03:45 | ERROR    | aiogram.dispatcher | Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-11-27 08:03:45 | WARNING  | aiogram.dispatcher | Sleep for 1.490584 seconds and try again... (tryings = 1, bot id = 9217436991)
+2026-11-27 08:03:47 | ERROR    | aiogram.dispatcher | Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-11-27 08:03:47 | WARNING  | aiogram.dispatcher | Sleep for 1.528765 seconds and try again... (tryings = 1, bot id = 9217436991)
+2026-11-27 08:03:52 | ERROR    | aiogram.dispatcher | Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-11-27 08:03:52 | WARNING  | aiogram.dispatcher | Sleep for 1.839553 seconds and try again... (tryings = 2, bot id = 9217436991)
+2026-11-27 08:03:59 | INFO     | aiogram.dispatcher | Connection established (tryings = 2, bot id = 9217436991)
+2026-11-27 08:04:12 | INFO     | aiogram.event | Update id=36689346 is handled. Duration 78 ms by bot id=9217436991
+2026-11-27 08:04:21 | INFO     | handlers.user | Message from user 6234833632 forwarded to admin 7696954002
+2026-11-27 08:04:21 | INFO     | aiogram.event | Update id=36689347 is handled. Duration 259 ms by bot id=9217436991
+2026-11-27 08:04:29 | INFO     | aiogram.event | Update id=36689348 is handled. Duration 143 ms by bot id=9217436991
+2026-11-27 08:04:50 | INFO     | aiogram.event | Update id=36689349 is handled. Duration 193 ms by bot id=9217436991
+2026-11-27 08:05:04 | INFO     | aiogram.event | Update id=36689350 is handled. Duration 127 ms by bot id=9217436991
+2026-11-27 08:05:10 | INFO     | handlers.user | Message from user 6234833632 forwarded to admin 7696954002
+2026-11-27 08:05:10 | INFO     | aiogram.event | Update id=36689351 is handled. Duration 235 ms by bot id=9217436991
+2026-11-27 08:05:17 | INFO     | aiogram.event | Update id=36689352 is handled. Duration 86 ms by bot id=9217436991
+2026-11-27 08:05:19 | INFO     | aiogram.event | Update id=36689353 is handled. Duration 132 ms by bot id=9217436991
+2026-11-27 08:05:19 | INFO     | aiogram.event | Update id=36689354 is handled. Duration 78 ms by bot id=9217436991
+2026-11-27 08:05:28 | INFO     | aiogram.event | Update id=36689355 is handled. Duration 239 ms by bot id=9217436991
+2026-11-27 08:05:32 | INFO     | aiogram.event | Update id=36689356 is handled. Duration 83 ms by bot id=9217436991
+2026-11-27 08:05:37 | INFO     | handlers.user | Message from user 6234833632 forwarded to admin 7696954002
+2026-11-27 08:05:37 | INFO     | aiogram.event | Update id=36689357 is handled. Duration 304 ms by bot id=9217436991
+2026-11-27 08:05:43 | INFO     | aiogram.event | Update id=36689358 is handled. Duration 129 ms by bot id=9217436991
+2026-11-27 08:05:45 | INFO     | aiogram.event | Update id=36689359 is handled. Duration 155 ms by bot id=9217436991
+2026-11-27 08:05:46 | INFO     | handlers.user | Message from user 5906131383 forwarded to admin 7696954002
+2026-11-27 08:05:46 | INFO     | aiogram.event | Update id=36689360 is handled. Duration 255 ms by bot id=9217436991
+2026-11-27 08:05:48 | INFO     | aiogram.event | Update id=36689361 is handled. Duration 152 ms by bot id=9217436991
+2026-11-27 08:05:49 | INFO     | aiogram.event | Update id=36689362 is handled. Duration 201 ms by bot id=9217436991
+2026-11-27 08:05:50 | INFO     | handlers.user | Message from user 6234833632 forwarded to admin 7696954002
+2026-11-27 08:05:50 | INFO     | aiogram.event | Update id=36689363 is handled. Duration 237 ms by bot id=9217436991
+2026-11-27 08:05:55 | INFO     | aiogram.event | Update id=36689364 is handled. Duration 182 ms by bot id=9217436991
+2026-11-27 08:05:58 | INFO     | aiogram.event | Update id=36689365 is handled. Duration 185 ms by bot id=9217436991
+2026-11-27 08:05:58 | INFO     | aiogram.event | Update id=36689366 is handled. Duration 82 ms by bot id=9217436991
+2026-11-27 08:05:59 | INFO     | aiogram.event | Update id=36689367 is handled. Duration 135 ms by bot id=9217436991
+2026-11-27 08:06:03 | INFO     | aiogram.event | Update id=36689368 is handled. Duration 88 ms by bot id=9217436991
+2026-11-27 08:06:09 | INFO     | aiogram.event | Update id=36689369 is handled. Duration 74 ms by bot id=9217436991
+2026-11-27 08:06:13 | INFO     | aiogram.event | Update id=36689370 is handled. Duration 82 ms by bot id=9217436991
+2026-11-27 08:06:14 | INFO     | handlers.user | Message from user 5906131383 forwarded to admin 7696954002
+2026-11-27 08:06:14 | INFO     | aiogram.event | Update id=36689371 is handled. Duration 233 ms by bot id=9217436991
+2026-11-27 08:06:16 | INFO     | aiogram.event | Update id=36689372 is handled. Duration 140 ms by bot id=9217436991
+2026-11-27 08:06:16 | INFO     | handlers.user | Message from user 6234833632 forwarded to admin 7696954002
+2026-11-27 08:06:17 | INFO     | aiogram.event | Update id=36689373 is handled. Duration 231 ms by bot id=9217436991
+2026-11-27 08:06:20 | INFO     | aiogram.event | Update id=36689374 is handled. Duration 140 ms by bot id=9217436991
+2026-11-27 08:06:22 | INFO     | aiogram.event | Update id=36689375 is handled. Duration 128 ms by bot id=9217436991
+2026-11-27 08:06:24 | INFO     | aiogram.event | Update id=36689376 is handled. Duration 169 ms by bot id=9217436991
+2026-11-27 08:06:26 | INFO     | aiogram.event | Update id=36689377 is handled. Duration 133 ms by bot id=9217436991
+2026-11-27 08:06:27 | INFO     | handlers.user | Message from user 6234833632 forwarded to admin 7696954002
+2026-11-27 08:06:27 | INFO     | aiogram.event | Update id=36689378 is handled. Duration 243 ms by bot id=9217436991
+2026-11-27 08:06:30 | INFO     | aiogram.event | Update id=36689379 is handled. Duration 208 ms by bot id=9217436991
+2026-11-27 08:06:31 | INFO     | aiogram.event | Update id=36689380 is handled. Duration 177 ms by bot id=9217436991
+2026-11-27 08:06:33 | INFO     | aiogram.event | Update id=36689381 is handled. Duration 165 ms by bot id=9217436991
+2026-11-27 08:06:35 | INFO     | aiogram.event | Update id=36689382 is handled. Duration 85 ms by bot id=9217436991
+2026-11-27 08:06:37 | INFO     | aiogram.event | Update id=36689383 is handled. Duration 70 ms by bot id=9217436991
+2026-11-27 08:06:40 | INFO     | handlers.user | Message from user 5906131383 forwarded to admin 7696954002
+2026-11-27 08:06:40 | INFO     | aiogram.event | Update id=36689384 is handled. Duration 241 ms by bot id=9217436991
+2026-11-27 08:06:45 | INFO     | aiogram.event | Update id=36689385 is handled. Duration 72 ms by bot id=9217436991
+2026-11-27 08:06:47 | INFO     | handlers.user | Message from user 6234833632 forwarded to admin 7696954002
+2026-11-27 08:06:47 | INFO     | aiogram.event | Update id=36689386 is handled. Duration 246 ms by bot id=9217436991
+2026-11-27 08:06:48 | INFO     | aiogram.event | Update id=36689387 is handled. Duration 72 ms by bot id=9217436991
+2026-11-27 08:06:56 | INFO     | handlers.user | Message from user 6234833632 forwarded to admin 7696954002
+2026-11-27 08:06:56 | INFO     | aiogram.event | Update id=36689388 is handled. Duration 467 ms by bot id=9217436991
+2026-11-27 08:08:28 | INFO     | root | Logging configured
+2026-11-27 08:08:28 | INFO     | __main__ | Database initialized
+2026-11-27 08:08:28 | INFO     | __main__ | Bot starting...
+2026-11-27 08:08:28 | INFO     | aiogram.dispatcher | Start polling
+2026-11-27 08:08:29 | INFO     | aiogram.dispatcher | Run polling for bot @slivpredlozka000bot id=9217436991 - 'Связь и предложка 📨'

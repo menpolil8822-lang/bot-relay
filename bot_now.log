@@ -1,0 +1,30 @@
+2026-11-27 01:12:03 | INFO     | root | Logging configured
+2026-11-27 01:12:03 | INFO     | __main__ | Database initialized
+2026-11-27 01:12:03 | INFO     | __main__ | Bot starting...
+2026-11-27 01:12:03 | INFO     | aiogram.dispatcher | Start polling
+2026-11-27 01:12:03 | INFO     | aiogram.dispatcher | Run polling for bot @slivpredlozka000bot id=9217436991 - 'связь с админом и предложка'
+2026-11-27 01:21:27 | INFO     | aiogram.event | Update id=36689313 is handled. Duration 183 ms by bot id=9217436991
+2026-11-27 01:21:43 | INFO     | aiogram.event | Update id=36689314 is handled. Duration 128 ms by bot id=9217436991
+2026-11-27 01:21:45 | INFO     | aiogram.event | Update id=36689315 is handled. Duration 146 ms by bot id=9217436991
+2026-11-27 01:21:49 | INFO     | aiogram.event | Update id=36689316 is handled. Duration 75 ms by bot id=9217436991
+2026-11-27 01:21:52 | INFO     | handlers.user | Message from user 1261322625 forwarded to admin 7696954002
+2026-11-27 01:21:52 | INFO     | aiogram.event | Update id=36689317 is handled. Duration 248 ms by bot id=9217436991
+2026-11-27 01:21:58 | INFO     | aiogram.event | Update id=36689318 is handled. Duration 141 ms by bot id=9217436991
+2026-11-27 01:22:06 | INFO     | aiogram.event | Update id=36689319 is handled. Duration 71 ms by bot id=9217436991
+2026-11-27 01:22:08 | INFO     | handlers.user | Blocked user 1261322625 tried to send message
+2026-11-27 01:22:08 | INFO     | aiogram.event | Update id=36689320 is handled. Duration 87 ms by bot id=9217436991
+2026-11-27 01:22:09 | INFO     | handlers.user | Blocked user 1261322625 tried to send message
+2026-11-27 01:22:09 | INFO     | aiogram.event | Update id=36689321 is handled. Duration 77 ms by bot id=9217436991
+2026-11-27 01:22:10 | INFO     | handlers.user | Blocked user 1261322625 tried to send message
+2026-11-27 01:22:10 | INFO     | aiogram.event | Update id=36689322 is handled. Duration 77 ms by bot id=9217436991
+2026-11-27 01:22:17 | INFO     | aiogram.event | Update id=36689323 is handled. Duration 126 ms by bot id=9217436991
+2026-11-27 01:22:20 | INFO     | aiogram.event | Update id=36689324 is handled. Duration 87 ms by bot id=9217436991
+2026-11-27 01:22:22 | INFO     | aiogram.event | Update id=36689325 is handled. Duration 137 ms by bot id=9217436991
+2026-11-27 01:22:23 | INFO     | handlers.user | Message from user 7696954002 forwarded to admin 7696954002
+2026-11-27 01:22:23 | INFO     | aiogram.event | Update id=36689326 is handled. Duration 305 ms by bot id=9217436991
+2026-11-27 01:22:26 | INFO     | aiogram.event | Update id=36689327 is handled. Duration 178 ms by bot id=9217436991
+2026-11-27 01:22:30 | INFO     | aiogram.event | Update id=36689328 is handled. Duration 90 ms by bot id=9217436991
+2026-11-27 01:22:31 | INFO     | handlers.user | Blocked user 7696954002 tried to send message
+2026-11-27 01:22:31 | INFO     | aiogram.event | Update id=36689329 is handled. Duration 70 ms by bot id=9217436991
+2026-11-27 01:22:35 | INFO     | aiogram.event | Update id=36689330 is handled. Duration 145 ms by bot id=9217436991
+2026-11-27 01:22:50 | INFO     | aiogram.event | Update id=36689331 is handled. Duration 81 ms by bot id=9217436991

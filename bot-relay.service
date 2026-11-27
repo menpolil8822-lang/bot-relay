@@ -1,0 +1,24 @@
+[Unit]
+Description=Telegram Bot Relay
+After=network.target
+
+[Service]
+Type=simple
+User=botuser
+WorkingDirectory=/opt/bot-relay
+ExecStart=/opt/bot-relay/.venv/bin/python main.py
+Restart=on-failure
+RestartSec=5
+StandardOutput=journal
+StandardError=journal
+
+EnvironmentFile=/opt/bot-relay/.env
+
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+ReadWritePaths=/opt/bot-relay/data /opt/bot-relay/logs
+
+[Install]
+WantedBy=multi-user.target
