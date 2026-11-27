@@ -6,8 +6,21 @@ from aiogram.types import (
 )
 
 
-def get_user_main_keyboard() -> ReplyKeyboardMarkup:
-    """Main keyboard for user with 'Связь с админом' button."""
+from config import settings
+
+
+def get_user_main_keyboard(is_admin: bool = False) -> ReplyKeyboardMarkup:
+    """Main keyboard: 'Связь с админом' for users, admin panel for admins."""
+    if is_admin:
+        return ReplyKeyboardMarkup(
+            keyboard=[
+                [KeyboardButton(text="📊 Статистика")],
+                [KeyboardButton(text="👥 Пользователи"), KeyboardButton(text="📋 Логи")],
+                [KeyboardButton(text="📢 Рассылка")],
+            ],
+            resize_keyboard=True,
+            is_persistent=True,
+        )
     return ReplyKeyboardMarkup(
         keyboard=[
             [KeyboardButton(text="💬 Связь с админом")],
@@ -15,6 +28,10 @@ def get_user_main_keyboard() -> ReplyKeyboardMarkup:
         resize_keyboard=True,
         is_persistent=True,
     )
+
+
+def is_admin_user(user_id: int) -> bool:
+    return user_id in settings.ADMIN_IDS
 
 
 def get_cancel_reply_keyboard() -> InlineKeyboardMarkup:

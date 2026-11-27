@@ -40,6 +40,13 @@
 - [x] `README.md` — инструкция по запуску, переменные окружения, структура
 - [x] Финальное тестирование всех сценариев
 
+## Этап 5: Бесплатный хостинг 24/7 ✅ ГОТОВО
+- [x] Репозиторий на GitHub: https://github.com/menpolil8822-lang/bot-relay
+- [x] Деплой на Railway.app (бесплатный тариф, Docker, автозапуск)
+- [x] Переменные окружения настроены (BOT_TOKEN, ADMIN_IDS, DATABASE_URL)
+- [x] Бот работает автономно 24/7, не зависит от локального ПК
+- [x] Статус: **Online** — https://railway.com/project/632207a7-edbf-43a5-8f48-bb2f52907e15
+
 ## Этап 4: UX и исправление багов ✅ ГОТОВО
 - [x] Кнопка `💬 Связь с админом` (ReplyKeyboardMarkup, `is_persistent=True`)
 - [x] FSM: писать можно только после нажатия кнопки (`UserState.waiting_message`)

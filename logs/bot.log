@@ -1516,3 +1516,7 @@ sqlalchemy.exc.PendingRollbackError: This Session's transaction has been rolled 
 2026-11-27 08:08:28 | INFO     | __main__ | Bot starting...
 2026-11-27 08:08:28 | INFO     | aiogram.dispatcher | Start polling
 2026-11-27 08:08:29 | INFO     | aiogram.dispatcher | Run polling for bot @slivpredlozka000bot id=9217436991 - 'Связь и предложка 📨'
+2026-11-27 08:23:22 | ERROR    | aiogram.dispatcher | Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-11-27 08:23:22 | WARNING  | aiogram.dispatcher | Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 9217436991)
+2026-11-27 08:23:27 | ERROR    | aiogram.dispatcher | Failed to fetch updates - TelegramConflictError: Telegram server says - Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-11-27 08:23:27 | WARNING  | aiogram.dispatcher | Sleep for 1.220846 seconds and try again... (tryings = 1, bot id = 9217436991)
